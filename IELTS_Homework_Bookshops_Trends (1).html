@@ -1,0 +1,1399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Homework · Bookshops, Book Clubs &amp; Trends · Complete IELTS 4–5</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f3ee;--paper:#fff;--ink:#1d2140;--muted:#666a82;--line:#e7e2d7;
+  --brand:#4338ca;--brand-soft:#eef0ff;--ok:#15803d;--ok-soft:#e6f7ec;--bad:#c62828;--bad-soft:#fdecec;
+  --r:18px;--shadow:0 1px 2px #1d21400d,0 8px 24px -12px #1d214026;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+.ipa{font-family:'Charis SIL','Doulos SIL','Noto Sans','Segoe UI','Lucida Sans Unicode','Arial Unicode MS',sans-serif;color:var(--brand);font-size:15px}
+h1,h2,h3,h4{line-height:1.25}
+button{font-family:inherit}
+
+/* ===== Header ===== */
+header.top{color:#fff;padding:22px 20px 20px;background:
+  radial-gradient(800px 300px at 8% -20%,#7c6cff66,transparent 70%),
+  radial-gradient(600px 260px at 95% 120%,#ff6b8a40,transparent 70%),
+  linear-gradient(135deg,#1b1f3d,#28306a 55%,#3a2766)}
+.top-inner{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
+.brand .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:.75;font-weight:700}
+.brand h1{font-family:Fraunces,Georgia,serif;font-size:clamp(24px,3.2vw,34px);margin:2px 0 0;letter-spacing:-.01em}
+.brand p{margin:2px 0 0;opacity:.8;font-size:14px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pill{background:#ffffff17;border:1px solid #ffffff2e;color:#fff;border-radius:999px;padding:6px 12px;font-size:13px;display:flex;align-items:center;gap:7px;cursor:pointer;user-select:none}
+.pill select{background:transparent;color:#fff;border:0;font:inherit;cursor:pointer}
+.pill select option{color:#1d2140}
+.pill input[type=range]{width:80px;accent-color:#ffc53d}
+.pill input[type=checkbox]{accent-color:#ffc53d}
+.score{background:#ffc53d;color:#1d2140;font-weight:800;border-color:#ffc53d}
+
+/* ===== Tabs ===== */
+nav.tabs{position:sticky;top:0;z-index:30;background:#fffdf8ee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.tabs-inner{max-width:1180px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:9px 14px;scrollbar-width:none}
+.tab{border:0;background:transparent;font-weight:600;font-size:14px;padding:8px 14px;border-radius:999px;color:var(--muted);cursor:pointer;white-space:nowrap;transition:.2s}
+.tab:hover{background:#0000000a;color:var(--ink)}
+.tab.active{background:var(--ink);color:#fff}
+
+main{max-width:1180px;margin:auto;padding:26px 16px 90px}
+.page{display:none;--acc:#4338ca;--acc-soft:#eef0ff}
+.page.active{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+#p-vocab{--acc:#7c3aed;--acc-soft:#f3edff}
+#p-speak{--acc:#c2337a;--acc-soft:#fdeef5}
+#p-pron{--acc:#8b5cf6;--acc-soft:#f2eeff}
+#p-wtheory,#p-write{--acc:#0f8b7f;--acc-soft:#e3f5f2}
+#p-grammar{--acc:#c2410c;--acc-soft:#fff0e6}
+#p-spell{--acc:#1d6fd6;--acc-soft:#e8f1ff}
+#p-game{--acc:#d97706;--acc-soft:#fff5df}
+
+.sec-head{margin:6px 0 20px}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.sec-head h2{font-family:Fraunces,Georgia,serif;font-size:clamp(28px,3.6vw,40px);margin:2px 0 6px;letter-spacing:-.015em}
+.sec-head p{margin:0;color:var(--muted);max-width:760px}
+
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;margin:0 0 18px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 10px;font-size:19px}
+.card h4{margin:14px 0 6px;font-size:16px}
+.theory{border-left:6px solid var(--acc);background:linear-gradient(100deg,var(--acc-soft),#fff 55%)}
+.theory .tag{display:inline-block;background:var(--acc);color:#fff;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;border-radius:6px;padding:2px 8px;margin-bottom:6px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.hl{background:linear-gradient(transparent 55%,#ffe08a 55%);font-weight:600}
+.acc{color:var(--acc);font-weight:700}
+table.t{width:100%;border-collapse:collapse;font-size:15px;margin:8px 0}
+table.t th,table.t td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+table.t th{background:var(--acc-soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--acc)}
+.tablewrap{overflow-x:auto}
+
+/* ===== Exercises ===== */
+.ex-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px}
+.num{min-width:36px;height:36px;border-radius:12px;background:var(--acc);color:#fff;display:grid;place-items:center;font-weight:800;flex:none;padding:0 8px}
+.ins{font-weight:700;font-size:16.5px}
+.ins small{display:block;font-weight:500;color:var(--muted);font-size:14px}
+input.gap,select.gap{font:inherit;font-weight:600;border:0;border-bottom:2px dashed var(--acc);background:var(--acc-soft);padding:1px 8px;border-radius:7px 7px 0 0;min-width:96px;color:var(--ink);outline:none;transition:.15s;max-width:100%}
+input.gap:focus,select.gap:focus{background:#fff;box-shadow:0 0 0 3px var(--acc-soft)}
+.gap.ok{border-bottom:2px solid var(--ok)!important;background:var(--ok-soft)!important;color:var(--ok)!important}
+.gap.bad{border-bottom:2px solid var(--bad)!important;background:var(--bad-soft)!important;color:var(--bad)!important}
+.eg{font-weight:700;color:var(--acc);font-style:italic;border-bottom:2px solid var(--acc);padding:0 4px}
+ol.q{padding-left:22px;margin:6px 0}
+ol.q>li{margin:9px 0}
+.ex-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center;padding-top:14px;border-top:1px dashed var(--line)}
+.btn{font-weight:600;font-size:14px;border-radius:11px;padding:8px 15px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink);transition:.15s;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--acc);color:var(--acc)}
+.btn.primary{background:var(--acc);color:#fff;border-color:var(--acc)}
+.btn.primary:hover{filter:brightness(1.08);color:#fff}
+.btn.big{font-size:16px;padding:12px 20px}
+.result{font-weight:800;margin-left:4px}
+.result.full{color:var(--ok)}
+button.say{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--acc);display:inline-grid;place-items:center;cursor:pointer;vertical-align:middle;flex:none;padding:0;transition:.15s;font-size:14px;line-height:1}
+button.say:hover{background:var(--acc);color:#fff;border-color:var(--acc)}
+button.say.sm{width:24px;height:24px}
+button.say.sm svg{width:13px;height:13px}
+button.say.playing{background:var(--acc);color:#fff;animation:pulse 1s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 var(--acc-soft)}70%{box-shadow:0 0 0 8px transparent}100%{box-shadow:0 0 0 0 transparent}}
+.tts{cursor:pointer;border-radius:6px;transition:background .15s}
+.tts:hover{background:var(--acc-soft)}
+.mcq{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:7px 14px;cursor:pointer;font-weight:600;font-size:15px;transition:.15s;color:var(--ink)}
+.opt:hover{border-color:var(--acc)}
+.opt.sel{border-color:var(--acc);background:var(--acc-soft);color:var(--acc)}
+.opt.ok{border-color:var(--ok)!important;background:var(--ok-soft)!important;color:var(--ok)!important}
+.opt.bad{border-color:var(--bad)!important;background:var(--bad-soft)!important;color:var(--bad)!important}
+details.reveal{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:#fcfbf8}
+details.reveal summary{cursor:pointer;padding:10px 14px;font-weight:700;color:var(--acc);list-style:none}
+details.reveal summary::before{content:"▸ ";}
+details.reveal[open] summary::before{content:"▾ ";}
+details.reveal>div{padding:0 16px 14px}
+.box-word{display:flex;flex-wrap:wrap;gap:8px;padding:10px 12px;border:2px dashed var(--acc);border-radius:12px;background:var(--acc-soft);margin:6px 0 12px}
+.box-word span{font-weight:700;color:var(--acc);padding:2px 10px;background:#fff;border-radius:8px;cursor:pointer}
+.chart-wrap{background:#fff;border:1px solid var(--line);border-radius:14px;padding:8px;margin:10px 0;max-width:720px}
+svg.chart{width:100%;height:auto;display:block}
+.c-title{font-weight:700;font-size:15px;fill:#1d2140}
+.c-ax{font-size:12px;fill:#666a82}
+.c-lab{font-size:12px;fill:#444}
+.c-grid{stroke:#ece8df}
+.c-val{font-size:11px;font-weight:700;fill:#1d2140}
+
+.tnote{display:none;border:1.5px dashed #d4a017;background:#fffaeb;border-radius:12px;padding:10px 14px;margin:12px 0;font-size:14.5px}
+.tnote::before{content:"👩‍🏫 Teacher's note";display:block;font-weight:800;color:#a16207;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:2px}
+body.teacher .tnote{display:block}
+.advice{background:#1d2140;color:#fff;border-radius:16px;padding:16px 20px}
+.advice b{color:#ffc53d}
+
+/* speech bubbles */
+.bubble{position:relative;background:#fff;border:2px solid var(--acc);border-radius:18px;padding:14px 16px 12px 58px;margin:12px 0}
+.bubble .who{position:absolute;left:12px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#fff;font-weight:800;display:grid;place-items:center}
+.statements{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.stmt{border:1.5px solid var(--line);border-radius:16px;padding:12px 14px;background:#fff}
+.stmt p{margin:0 0 8px;font-weight:600}
+.stmt .yn{display:flex;gap:6px}
+.stmt .yn button{flex:1;border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:5px;cursor:pointer;font-weight:600;font-size:13px}
+.stmt .yn button.on.y{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+.stmt .yn button.on.n{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.cue{background:#fff;border:2px solid var(--acc);border-radius:16px;padding:16px 20px;box-shadow:6px 6px 0 var(--acc-soft)}
+.cue h4{margin:0 0 6px}
+.cue ul{margin:4px 0 6px;padding-left:22px}
+textarea{width:100%;font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;resize:vertical;min-height:70px;background:#fffdfa}
+textarea:focus,input.txt:focus{outline:none;border-color:var(--acc);box-shadow:0 0 0 3px var(--acc-soft)}
+input.txt{font:inherit;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;width:100%;background:#fffdfa}
+.notes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.notes-grid label{font-weight:700;font-size:14px;color:var(--acc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;font-size:14px;font-weight:600;cursor:pointer;transition:.15s;color:var(--ink)}
+.chip:hover{border-color:var(--acc)}
+.chip.picked{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip.ok{border-color:var(--ok);background:var(--ok-soft);color:var(--ok)}
+.chip.bad{border-color:var(--bad);background:var(--bad-soft);color:var(--bad)}
+.sorter .pool{min-height:52px;border:2px dashed var(--line);border-radius:14px;padding:10px;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.sorter .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sorter .col{border:2px solid var(--acc);border-radius:14px;min-height:130px;padding:10px;cursor:pointer;background:#fff;transition:.15s}
+.sorter .col:hover{background:var(--acc-soft)}
+.sorter .col h4{margin:0 0 8px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--acc)}
+.sorter .col .chip{margin:3px}
+
+/* timer */
+.timer{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:#1d2140;color:#fff;border-radius:16px;padding:12px 16px}
+.timer .clock{font-family:Fraunces,serif;font-size:38px;font-weight:800;min-width:110px;letter-spacing:.02em}
+.timer .lbl{font-size:13px;opacity:.75;min-width:120px}
+.timer .btn{background:#ffffff14;color:#fff;border-color:#ffffff33}
+.timer .btn:hover{background:#ffc53d;color:#1d2140}
+.timer.done .clock{color:#ff8a8a;animation:blink 1s 3}
+@keyframes blink{50%{opacity:.2}}
+
+/* syllables */
+.sw-row{display:flex;flex-wrap:wrap;gap:10px 18px}
+.sw{display:inline-flex;align-items:center;gap:4px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:6px 8px}
+.syl{border:0;background:var(--acc-soft);color:var(--ink);font-weight:600;font-size:17px;padding:4px 9px;border-radius:8px;cursor:pointer;transition:.15s}
+.syl:hover{background:#e0d7ff}
+.syl.sel{background:var(--acc);color:#fff;transform:scale(1.12) translateY(-2px)}
+.syl.ok{background:var(--ok)!important;color:#fff!important}
+.syl.bad{background:var(--bad)!important;color:#fff!important}
+.stress-big{font-size:20px;font-weight:600}
+.stress-big b{color:var(--acc);text-transform:uppercase;font-weight:800}
+.rec{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.rec .dot{width:12px;height:12px;border-radius:50%;background:#bbb}
+.rec.on .dot{background:#e11d48;animation:blink 1s infinite}
+
+/* strength scale */
+.scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0}
+.scale div{border-radius:12px;padding:10px 8px;text-align:center;font-weight:700;color:#fff;font-size:14px}
+.scale small{display:block;font-weight:500;opacity:.9;font-size:12px}
+
+/* ===== Vocabulary ===== */
+.vtool{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.vtool .txt{max-width:320px}
+.catbar{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.catbar .chip.picked{background:var(--c,var(--ink));border-color:var(--c,var(--ink))}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+.vcard{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px 14px 22px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.vcard::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--c)}
+.vtop{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.vw{font-family:Fraunces,Georgia,serif;font-size:25px;font-weight:800;line-height:1.15}
+.vmeta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:3px}
+.pos{font-size:12px;font-weight:700;background:#f1f0f6;border-radius:6px;padding:1px 7px;color:var(--muted)}
+.cat-tag{font-size:11px;font-weight:700;color:var(--c)}
+.vbtns{display:flex;gap:6px}
+.senses{margin:10px 0 0;padding-left:20px}
+.senses>li{margin-bottom:9px}
+.senses>li::marker{color:var(--c);font-weight:800}
+.en{font-size:15px}
+.vi{color:#a14b06;font-size:14.5px;font-weight:600}
+body.novi .vi{display:none}
+.exl{list-style:none;padding:0;margin:4px 0 0}
+.exl li{display:flex;gap:7px;align-items:flex-start;font-size:14.5px;font-style:italic;color:#2c3050;margin:3px 0}
+.exl li b{font-style:normal;color:var(--c)}
+.exl .say{margin-top:1px}
+.note{margin-top:8px;font-size:13.5px;background:#f7f6fb;border-radius:10px;padding:6px 10px;color:#3b3f5c}
+
+/* flashcards */
+.modal{position:fixed;inset:0;background:#0f1230cc;display:none;place-items:center;z-index:100;padding:16px}
+.modal.open{display:grid}
+.fc{width:min(560px,100%);perspective:1200px}
+.fc-card{height:340px;position:relative;transform-style:preserve-3d;transition:transform .5s;cursor:pointer}
+.fc-card.flip{transform:rotateY(180deg)}
+.fc-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+.fc-back{transform:rotateY(180deg);background:#fffaf0}
+.fc-face .vw{font-size:40px}
+.fc-nav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;color:#fff;gap:10px}
+.fc-nav .btn{background:#ffffff1a;color:#fff;border-color:#ffffff40}
+
+/* home */
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.sorter .cols{grid-template-columns:1fr}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.tile{border:1px solid var(--line);border-radius:16px;padding:14px;background:#fff;cursor:pointer;transition:.2s;text-align:left}
+.tile:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--tc)}
+.tile .ic{font-size:26px}
+.tile b{display:block;margin-top:4px;color:var(--tc)}
+.tile span{font-size:13.5px;color:var(--muted)}
+
+/* game */
+.game{max-width:720px;margin:auto;text-align:center}
+.game .qbox{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.game .prompt{font-size:22px;font-weight:700;margin:10px 0 18px}
+.game .opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.game .opt{font-size:17px;padding:12px}
+.progress{height:10px;background:#eee;border-radius:99px;overflow:hidden;margin:10px 0}
+.progress i{display:block;height:100%;background:var(--acc);width:0;transition:.3s}
+
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(120px);background:#1d2140;color:#fff;padding:10px 18px;border-radius:12px;font-weight:600;z-index:200;transition:.3s;max-width:90vw}
+.toast.show{transform:translateX(-50%) translateY(0)}
+.confetti{position:fixed;top:-30px;font-size:24px;z-index:300;pointer-events:none;animation:drop 1.6s ease-in forwards}
+@keyframes drop{to{transform:translateY(110vh) rotate(540deg);opacity:.2}}
+.wc{font-weight:800}
+.wc.good{color:var(--ok)}
+.check-list label{display:block;margin:4px 0}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:20px}
+@media print{nav.tabs,header .tools,.ex-actions{display:none}.page{display:block!important}}
+
+.counter{display:flex;align-items:center;gap:8px}
+.counter button{width:34px;height:34px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-weight:800;font-size:18px;cursor:pointer;color:var(--acc)}
+.counter button:hover{background:var(--acc);color:#fff}
+.counter b{min-width:28px;text-align:center;font-size:22px}
+.covered svg{filter:blur(14px);opacity:.3;transition:.3s}
+.stress-ans{display:none;color:var(--acc);font-weight:800;margin-left:8px;letter-spacing:.03em}
+.show-stress .stress-ans{display:inline}
+.stmt .yn3 button.on{background:var(--acc-soft);border-color:var(--acc);color:var(--acc)}
+.tip{background:var(--acc-soft);border-radius:12px;padding:10px 14px;margin:10px 0}
+.submit-card{border:2px solid var(--acc);background:linear-gradient(120deg,var(--acc-soft),#fff 60%);margin-top:26px}
+.sub-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.sub-row .stuName{max-width:320px;flex:1;min-width:200px}
+.sub-status{margin-top:10px;font-weight:600}
+.sub-fallback{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.sub-fallback[hidden]{display:none}
+.namepill{cursor:pointer;font:inherit;font-size:13px}
+.namepill.missing{background:#ffc53d;color:#1d2140;border-color:#ffc53d;font-weight:800;animation:pulseb 1.4s infinite}
+.name-card{border:2px solid var(--acc)}
+.name-card .stuName{max-width:380px;font-size:17px;font-weight:600}
+.name-box{background:#fff;border-radius:22px;padding:26px;width:min(420px,100%);text-align:center}
+.name-box .txt{font-size:17px;text-align:center}
+.local-warn{background:#fff4dc;border:2px solid #f59e0b;border-radius:14px;padding:12px 16px;margin-bottom:18px}
+.stuName.need{border-color:#e11d48!important;box-shadow:0 0 0 3px #ffe4ea!important}
+.sub-backup{margin-top:12px;padding:10px 12px;border:1.5px dashed var(--acc);border-radius:12px;background:#fffdfa}
+.sub-backup.pulse{animation:pulseb 1.2s 3;background:#fff7e6}
+@keyframes pulseb{50%{box-shadow:0 0 0 6px var(--acc-soft)}}
+details.reveal.locked summary{color:var(--muted)}
+details.reveal.locked summary::before{content:"🔒 "}
+.stmt .txt{font-size:14px;padding:6px 10px}
+
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.para{border-radius:14px;padding:12px 14px;color:#1d2140;font-size:14px;display:flex;flex-direction:column;gap:4px}
+.para b{font-size:16px}.para i{font-size:13.5px;color:#3b3f5c}
+.p1{background:#e8f1ff}.p2{background:#fff4dc}.p3{background:#e3f5f2}.p4{background:#fdeef5}
+.flow{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+@media(max-width:760px){.flow{grid-template-columns:1fr}}
+.flow .q{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px}
+.flow .a{background:var(--acc-soft);border-radius:12px;padding:10px 12px;font-weight:600}
+ol.dev>li{margin:10px 0}
+ol.dev .tts{background:#f7f6fb;padding:1px 6px}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px;margin-top:6px}
+.ways div{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px 10px;font-size:14.5px}
+.ways small{display:block;color:var(--acc);font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:11px}
+.vrecbar{display:flex;gap:6px;margin:10px 0 2px;flex-wrap:wrap}
+.vbtn{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font-size:13px;font-weight:700;cursor:pointer;color:var(--ink)}
+.vbtn:hover:not(:disabled){border-color:var(--c,var(--acc));color:var(--c,var(--acc))}
+.vbtn:disabled{opacity:.4;cursor:default}
+.vbtn.recording{background:#e11d48;border-color:#e11d48;color:#fff;animation:blink 1s infinite}
+.vbtn.playing{background:var(--c,var(--acc));color:#fff}
+.fc-face .vrecbar{justify-content:center}
+.chart-wrap.wide{max-width:780px}
+.writebox label{display:block;font-weight:800;color:var(--acc);margin:12px 0 4px}
+.writebox .guide{font-weight:500;color:var(--muted);font-size:13.5px}
+.prog{list-style:none;padding:0;margin:0}.prog li{padding:8px 0;border-bottom:1px solid var(--line)}.prog a{color:inherit;font-weight:700}
+ol.steps li{margin:6px 0}
+.lbl{display:block;font-weight:700;font-size:14px;color:var(--acc);margin:10px 0 4px}
+.p3card{box-shadow:none;background:#fffafc}
+.rec .dlBtn{text-decoration:none}
+#p-theory{--acc:#0f8b7f;--acc-soft:#e3f5f2}
+#p-final{--acc:#be123c;--acc-soft:#ffe4ea}
+.tab-final{color:#be123c!important;border:1.5px solid #be123c!important}
+.tab-final.active{background:#be123c!important;color:#fff!important}
+.submit-all{border:2px solid var(--acc);background:linear-gradient(120deg,var(--acc-soft),#fff 60%)}
+.total-bar{margin-top:14px;font-weight:800;font-size:18px}
+.bar{height:10px;background:#eee;border-radius:99px;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--acc)}
+.st-ok{color:var(--ok);font-weight:700}.st-warn{color:#b45309;font-weight:700}
+#finalWarn ul{margin:8px 0 0;padding-left:20px;color:#b45309}
+#p-write{--acc:#0f8b7f;--acc-soft:#e3f5f2}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <div class="eyebrow">🏠 Homework &amp; Revision · Complete IELTS Bands 4–5 · Workbook</div>
+      <h1>Bookshops, Book Clubs &amp; Describing Trends</h1>
+      <p>Writing Task 1 · Prepositions · Adverbs · Vocabulary with recording · Speaking Parts 2 &amp; 3</p>
+    </div>
+    <div class="tools">
+      <label class="pill" title="Accent">🔊
+        <select id="accent"><option value="en-GB">UK</option><option value="en-US">US</option></select>
+      </label>
+      <label class="pill" title="Speaking speed">🐢 <input type="range" id="rate" min="0.5" max="1.2" step="0.05"> 🐇</label>
+      <label class="pill"><input type="checkbox" id="showVi"> Vietnamese meanings</label>
+      <button class="pill namepill" id="namePill" type="button">👤 <span id="nameShow">Add your name</span></button>
+      <span class="pill score">⭐ <span id="score">0</span> points</span>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="tabs-inner">
+    <button class="tab active" data-p="home">🏠 Start here</button>
+    <button class="tab" data-p="theory">📘 Theory</button>
+    <button class="tab" data-p="vocab">📚 Vocabulary</button>
+    <button class="tab" data-p="write">✍️ Writing</button>
+    <button class="tab" data-p="grammar">🧩 Prepositions</button>
+    <button class="tab" data-p="spell">🔤 Adverbs</button>
+    <button class="tab" data-p="speak">🗣️ Speaking</button>
+    <button class="tab" data-p="game">🎮 Game</button>
+    <button class="tab tab-final" data-p="final">📦 Submit all</button>
+  </div>
+</nav>
+
+<main>
+<div class="local-warn" id="localWarn" hidden>⚠️ <b>You opened this page as a file on your computer.</b> Submitting by email will not work. Please open the <b>link</b> from your teacher, or use <b>📋 Copy my work / ⬇️ Download</b> to send your work.</div>
+
+<!-- ================= HOME ================= -->
+<section class="page active" id="p-home">
+  <div class="sec-head">
+    <div class="kicker">Homework overview</div>
+    <h2>Your homework this week</h2>
+    <p>Revise the theory from class, practise the vocabulary (listen, record yourself, play it back), complete the workbook exercises and practise speaking. Submit each section to your teacher.</p>
+  </div>
+  <div class="card name-card">
+    <h3>👤 Student name</h3>
+    <p class="small muted">Type your <b>full name</b> before you start. It is added to every piece of work you submit.</p>
+    <div class="sub-row"><input class="txt stuName" id="homeName" placeholder="e.g. Nguyen Van An" autocomplete="name"><span class="small" id="nameOk"></span></div>
+  </div>
+  <div class="grid2">
+    <div class="card">
+      <h3>📋 Steps</h3>
+      <ol class="steps">
+        <li><b>📘 Theory</b>: revise Task 1 structure, <b>how to divide your body paragraphs</b> and <b>7 ways to develop your ideas</b>.</li>
+        <li><b>📚 Vocabulary</b>: for each word, click 🔊 to listen, 🎙️ to record yourself, then ▶ to compare.</li>
+        <li><b>✍️ Writing</b>: Exercises 1–4, then write the full Task 1 answer (at least 150 words).</li>
+        <li><b>🧩 Prepositions</b> and <b>🔤 Adverbs</b>: short grammar and spelling practice.</li>
+        <li><b>🗣️ Speaking</b>: a new Part 2 and Part 3 test. Record yourself and write your answers.</li>
+        <li><b>🎮 Game</b>: test your vocabulary.</li>
+      </ol>
+      <div class="tip small">🔒 <b>Show answers</b>, sample answers and model answers <b>unlock after you submit</b> a section. Your teacher sees your <b>first-try</b> score, so think before you click Check!</div>
+      <p class="small muted">Suggested time: 2–2.5 hours, over 2–3 days. Your work is saved in this browser.</p>
+    </div>
+    <div class="card">
+      <h3>✅ My progress</h3>
+      <div id="hwProgress"></div>
+      <button class="btn primary" style="margin-top:12px" data-go2="final">📦 Finished? Submit the whole homework</button>
+      <h4 style="margin-top:16px">🎙️ Microphone check</h4>
+      <p class="small muted">The recording tools need your microphone. Click below and allow access.</p>
+      <div class="rec"><span class="dot"></span><button class="btn recBtn">🎙️ Test my microphone</button><button class="btn playBtn" disabled>▶️ Play back</button><span class="small muted recMsg">Say: “I love browsing in bookshops.”</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= THEORY ================= -->
+<section class="page" id="p-theory">
+  <div class="sec-head">
+    <div class="kicker">Revision · Theory from class</div>
+    <h2>Writing Task 1: how to analyse and write</h2>
+    <p>Read carefully before you do the Writing section. Click any sentence with a light background to hear it.</p>
+  </div>
+
+  <div class="card theory">
+    <span class="tag">1 · Structure</span>
+    <h3>Four paragraphs, about 150–180 words</h3>
+    <div class="grid4">
+      <div class="para p1"><b>① Introduction</b><span>Paraphrase the task in 1 sentence.</span><i class="tts">The graph gives information about the number of customers visiting a bookshop over a six-month period.</i></div>
+      <div class="para p2"><b>② Overview</b><span>The 2 main features. <u>No numbers.</u></span><i class="tts">Overall, customer numbers rose over the period, although there were some fluctuations.</i></div>
+      <div class="para p3"><b>③ Body 1</b><span>Details + numbers + comparisons.</span><i>See section 2 below for how to divide the body.</i></div>
+      <div class="para p4"><b>④ Body 2</b><span>Details + numbers + comparisons.</span><i>Each body paragraph: 3–4 sentences.</i></div>
+    </div>
+  </div>
+
+  <div class="card theory">
+    <span class="tag">2 · How to divide the body</span>
+    <h3>Choose the split that shows the information most clearly</h3>
+    <p>A good split puts <b>similar information together</b> and makes <b>comparisons easy</b>. Ask yourself these 3 questions:</p>
+    <div class="flow">
+      <div class="q">❓ Is there a <b>turning point</b>, a moment when the trend changes or the lines cross or meet?</div>
+      <div class="a">✅ Yes → <b>Split by TIME</b> (before / after the turning point)</div>
+      <div class="q">❓ Are there <b>2+ lines</b> with <b>very different shapes</b> and no clear shared turning point?</div>
+      <div class="a">✅ Yes → <b>Split by GROUP / VARIABLE</b> (one line per paragraph)</div>
+      <div class="q">❓ Is there <b>only one line</b>?</div>
+      <div class="a">✅ Split by TIME: a <b>calm period</b> vs a <b>dramatic period</b></div>
+    </div>
+    <div class="tablewrap"><table class="t">
+      <tr><th>Split</th><th>When to use it</th><th>Example plan</th></tr>
+      <tr><td><b>🕒 By time</b></td><td>There's a clear turning point: the lines cross, meet, or change direction together.</td><td><b>Starmouth library:</b> Body 1 = 2009–2011 (boys ahead → equal in 2011); Body 2 = 2011–2012 (boys fall, girls overtake).<br><b>Borderline bookshop:</b> Body 1 = April–June (small changes); Body 2 = July–September (big changes).</td></tr>
+      <tr><td><b>👥 By group / variable</b></td><td>Each line has its own story, or the lines measure different things.</td><td><b>Starmouth library:</b> Body 1 = boys; Body 2 = girls.<br><b>Council donations:</b> Body 1 = money; Body 2 = members.</td></tr>
+      <tr><td><b>↕ By direction</b></td><td>Many lines: some go up, some go down.</td><td>Body 1 = items that increased; Body 2 = items that decreased or stayed stable.</td></tr>
+      <tr><td><b>❌ Year by year</b></td><td>Never. It is a list, not an analysis, and there are too many paragraphs.</td><td>“In Year 1… In Year 2… In Year 3… In Year 4…”</td></tr>
+    </table></div>
+    <div class="tip">💡 <b>The best answer often splits by time</b> when two lines change at the same moment, because then each paragraph can <b>compare</b> the two lines. Comparing is what the task asks: <i>“make comparisons where relevant”</i>.</div>
+  </div>
+
+  <div class="card theory">
+    <span class="tag">3 · Developing your ideas</span>
+    <h3>7 ways to develop an idea: from a basic sentence to a band 6 sentence</h3>
+    <ol class="dev">
+      <li><b>Describe the start</b><br><span class="tts">In April, the bookshop had about 800 customers.</span> · <span class="tts">Customer numbers started at around 800 in April.</span></li>
+      <li><b>Describe the change: use 4 structures</b> (don't repeat the same one!)
+        <div class="ways">
+          <div><small>Verb + adverb</small><span class="tts">Customer numbers <b>rose sharply</b> in July.</span></div>
+          <div><small>There was + adj + noun</small><span class="tts"><b>There was a sharp rise</b> in customer numbers in July.</span></div>
+          <div><small>Time + saw + adj + noun</small><span class="tts"><b>July saw a sharp rise</b> in customer numbers.</span></div>
+          <div><small>Subject + experienced + noun</small><span class="tts">The bookshop <b>experienced a sharp rise</b> in customers in July.</span></div>
+        </div></li>
+      <li><b>Add the numbers with the right preposition</b><br><span class="tts">rose <b>from</b> 850 <b>to</b> 1,800 · rose <b>by</b> 950 · a rise <b>of</b> 950 · peaked <b>at</b> 1,950</span></li>
+      <li><b>Describe the highest / lowest point</b><br><span class="tts">Numbers <b>peaked at</b> about 1,950 in September.</span> · <span class="tts">Sales <b>hit a low of</b> 50 in December.</span></li>
+      <li><b>Compare</b><br><span class="tts">Donations fell in Year 4, <b>whereas</b> membership kept rising.</span> · <span class="tts">Girls <b>overtook</b> boys after 2011.</span></li>
+      <li><b>Link two changes</b><br><span class="tts">There was a slight increase in May, <b>followed by</b> a slight decrease in June.</span></li>
+      <li><b>Combine into one longer sentence</b> (band 6)<br><span class="tts">Customer numbers rose sharply to 1,800 in July, <b>before falling</b> to around 1,550 in August.</span><br><span class="tts">Donations increased dramatically, <b>reaching a peak of</b> £40,000 in Year 3.</span></li>
+    </ol>
+  </div>
+
+  <div class="grid2">
+    <div class="card theory">
+      <span class="tag">4 · Size of change</span>
+      <div class="scale">
+        <div style="background:#9ccfc8">slight<small>slightly</small></div>
+        <div style="background:#5fb5aa">gradual / steady<small>gradually · steadily</small></div>
+        <div style="background:#2e9a8d">significant<small>significantly</small></div>
+        <div style="background:#0f7d71">sharp / rapid<small>sharply · rapidly</small></div>
+        <div style="background:#0a5a52">dramatic<small>dramatically</small></div>
+      </div>
+      <p class="small"><b>Adjective + noun:</b> a <i>slight</i> increase · <b>Verb + adverb:</b> increased <i>slightly</i></p>
+    </div>
+    <div class="card theory">
+      <span class="tag">5 · Tenses</span>
+      <ul class="small">
+        <li><b>Past simple</b>: the period is finished (<i>2011, Years 1–4, April–September</i>): <span class="tts">Sales <b>rose</b> between January and March.</span></li>
+        <li><b>Present perfect</b>: the trend goes up to <b>now / the present</b>: <span class="tts">The number of members <b>has risen</b> since 2020.</span></li>
+        <li><b>Present simple</b> to describe the graph: <span class="tts">The graph <b>shows</b>…</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card theory">
+    <span class="tag">6 · Prepositions</span>
+    <div class="tablewrap"><table class="t">
+      <tr><th>Preposition</th><th>Use</th><th>Example</th></tr>
+      <tr><td><b>in</b></td><td>months, years / what changed</td><td class="tts">in July · in 2011 · a rise in sales</td></tr>
+      <tr><td><b>from … to</b></td><td>start and end figures or times</td><td class="tts">rose from 90 to 130 · from April to June</td></tr>
+      <tr><td><b>between … and</b></td><td>a period of time</td><td class="tts">between January and March</td></tr>
+      <tr><td><b>by</b></td><td>the size of the change</td><td class="tts">fell by 20</td></tr>
+      <tr><td><b>of</b></td><td>size of change after a noun</td><td class="tts">an increase of 100%</td></tr>
+      <tr><td><b>at</b></td><td>the level of a peak / low</td><td class="tts">peaked at 130</td></tr>
+      <tr><td><b>over / during / for / throughout</b></td><td>a whole period</td><td class="tts">over a one-year period · for the last two months</td></tr>
+    </table></div>
+  </div>
+</section>
+
+<!-- ================= VOCAB ================= -->
+<section class="page" id="p-vocab">
+  <div class="sec-head">
+    <div class="kicker">Vocabulary bank</div>
+    <h2>Listen 🔊 · Record 🎙️ · Compare ▶</h2>
+    <p>Learner-dictionary definitions, Vietnamese meanings (optional) and examples for each meaning. Record yourself saying each word, then play it back and compare it with the model.</p>
+  </div>
+  <div class="tip small">🎙️ <b>How to practise:</b> ① click 🔊 and listen ② click 🎙️ and say the word, then click ⏹ (it stops automatically after 5 seconds) ③ click <b>▶ Me</b> to hear yourself, or <b>⇄ Compare</b> to hear the model and then your voice.</div>
+  <div class="vtool">
+    <input class="txt" id="vsearch" placeholder="🔎 Search a word or meaning…">
+    <button class="btn primary" id="fcOpen">🃏 Flashcards</button>
+    <span class="muted small" id="vcount"></span>
+    <span class="muted small" id="recCount"></span>
+  </div>
+  <div class="catbar" id="catbar"></div>
+  <div class="vgrid" id="vgrid"></div>
+</section>
+
+<!-- ================= WRITING ================= -->
+<section class="page" id="p-write">
+  <div class="sec-head">
+    <div class="kicker">Workbook · Writing Task 1</div>
+    <h2>Writing practice</h2>
+    <p>Do Exercises 1–4, then write the full answer. Click <b>Check</b> after each exercise.</p>
+  </div>
+
+  <div class="card ex" id="w1">
+    <div class="ex-head"><div class="num">1</div><div class="ins">Look at the graph and complete sentences 1–8 with words and phrases from the box. There are two words or phrases that you do not need.</div></div>
+    <div class="box-word"><span>decreased slightly</span><span>downward trend</span><span>fell again</span><span>fluctuations</span><span>increased slightly</span><span><s>number</s></span><span>peaked</span><span>rose sharply</span><span>steady trend</span><span>upward trend</span></div>
+    <div class="chart-wrap" id="chShop"></div>
+    <ol class="q">
+      <li>The graph shows the <span class="eg">number</span> of customers visiting a bookshop over a six-month period.</li>
+      <li>Customer numbers <select class="gap" data-a="increased slightly" data-opts="W1"></select> in May.</li>
+      <li>Customer numbers <select class="gap" data-a="decreased slightly" data-opts="W1"></select> the following month.</li>
+      <li>Customer numbers <select class="gap" data-a="rose sharply" data-opts="W1"></select> in July.</li>
+      <li>Customer numbers <select class="gap" data-a="fell again" data-opts="W1"></select> in August.</li>
+      <li>Customer numbers <select class="gap" data-a="peaked" data-opts="W1"></select> in September.</li>
+      <li>There were <select class="gap" data-a="fluctuations" data-opts="W1"></select> in customer numbers between April and September.</li>
+      <li>The graph shows an <select class="gap" data-a="upward trend" data-opts="W1"></select> generally.</li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="w2">
+    <div class="ex-head"><div class="num">2</div><div class="ins">Complete the second sentence in each pair, replacing the words in bold. Use words from the box. You will need some words more than once.<small>Changing a verb phrase into a noun phrase is one of the 4 structures in Theory 3.</small></div></div>
+    <div class="box-word"><span>about</span><span>another</span><span>decrease</span><span>fall</span><span>fluctuated</span><span>gives</span><span>increase</span><span>information</span><span>peak</span><span>reached</span><span>rise</span><span>sharp</span><span>slight</span></div>
+    <ol class="q" style="line-height:2.2">
+      <li>The graph <b>shows</b> the number of customers… → The graph <span class="eg">gives information about</span> the number of customers…</li>
+      <li>Customer numbers <b>increased slightly</b> in May. → There was a <input class="gap" size="16" data-a="slight increase|slight rise"> in customer numbers in May.</li>
+      <li>Customer numbers <b>decreased slightly</b> the following month. → There was a <input class="gap" size="16" data-a="slight decrease|slight fall"> in customer numbers the following month.</li>
+      <li>Customer numbers <b>rose sharply</b> in July. → There was a <input class="gap" size="16" data-a="sharp rise|sharp increase"> in customer numbers in July.</li>
+      <li>Customer numbers <b>fell again</b> in August. → There was <input class="gap" size="16" data-a="another fall|another decrease"> in customer numbers in August.</li>
+      <li>Customer numbers <b>peaked</b> in September. → Customer numbers <input class="gap" data-a="reached"> a <input class="gap" data-a="peak"> in September.</li>
+      <li>There were <b>fluctuations</b> in customer numbers during the six-month period. → Customer numbers <input class="gap" data-a="fluctuated"> during the six-month period.</li>
+    </ol>
+  </div>
+
+  <div class="card ex" id="w3">
+    <div class="ex-head"><div class="num">3–4</div><div class="ins">Look at the Writing task and the graph. Are the sentences True or False?</div></div>
+    <div class="cue" style="margin-bottom:12px">
+      <p style="margin:0" class="tts"><i>The graph below shows how much money a city council gave to book clubs over a four-year period.</i></p>
+      <p style="margin:6px 0 0" class="tts"><i>Summarise the information by selecting and reporting the main features, and make comparisons where relevant. You should write at least 150 words.</i></p>
+    </div>
+    <div class="chart-wrap wide" id="chCouncil"></div>
+    <p class="small muted">Figures on this redrawn graph are approximate.</p>
+    <ol class="q">
+      <li>The graph shows how much money a city council received from book clubs in the city.<div class="mcq" data-a="1"><button class="opt">True</button><button class="opt">False</button></div></li>
+      <li>The graph also shows how many book club members there were in the city.<div class="mcq" data-a="0"><button class="opt">True</button><button class="opt">False</button></div></li>
+      <li>The graph covers a period of time that began and ended in the past.<div class="mcq" data-a="0"><button class="opt">True</button><button class="opt">False</button></div></li>
+      <li>Over the four-year period, there was a steady rise in the amount of money that was given.<div class="mcq" data-a="1"><button class="opt">True</button><button class="opt">False</button></div></li>
+      <li>Over the same period, the number of book club members fluctuated.<div class="mcq" data-a="1"><button class="opt">True</button><button class="opt">False</button></div></li>
+      <li>Generally, there was a downward trend in the number of book club members.<div class="mcq" data-a="1"><button class="opt">True</button><button class="opt">False</button></div></li>
+    </ol>
+    <details class="reveal"><summary>Explanations</summary><div class="small">
+      1 False: the council <b>gave</b> money <b>to</b> book clubs. · 2 True: the dotted line and the right-hand axis. · 3 True: a finished four-year period, so use the <b>past simple</b>. · 4 False: a slight rise, then a sharp rise, then a fall. · 5 False: membership fell slightly and then rose sharply. It changed direction only once, so “fluctuated” is not a good description. · 6 False: the general trend was <b>upward</b>.
+    </div></details>
+  </div>
+
+  <div class="card ex" id="w4">
+    <div class="ex-head"><div class="num">4b</div><div class="ins">Analyse before you write: plan your answer for the council graph.<small>Use Theory 2 (how to divide the body).</small></div></div>
+    <ol class="q">
+      <li>What is the <b>turning point</b> on this graph?<div class="mcq" data-a="1"><button class="opt">Year 1</button><button class="opt">The end of Year 2: both lines start rising sharply</button><button class="opt">There is no turning point</button></div></li>
+      <li>Which way of dividing the body is <b>NOT</b> a good idea?<div class="mcq" data-a="2"><button class="opt">Body 1: Years 1–2 · Body 2: Years 3–4</button><button class="opt">Body 1: money · Body 2: members</button><button class="opt">Body 1: Year 1 · Body 2: Year 2 · Body 3: Year 3 · Body 4: Year 4</button></div></li>
+      <li>Which sentence is the best <b>overview</b>?<div class="mcq" data-a="0"><button class="opt">Overall, both the amount of money and the number of members increased, and the biggest changes happened after Year 2.</button><button class="opt">Overall, the money rose from £21,000 to £35,000.</button><button class="opt">In Year 1, the council gave £21,000 to book clubs.</button></div></li>
+      <li>Which is the most interesting <b>comparison</b> to include?<div class="mcq" data-a="1"><button class="opt">The graph has two lines.</button><button class="opt">In Year 4, donations fell, but membership kept rising.</button><button class="opt">The money is in pounds.</button></div></li>
+      <li>Which tense should you mainly use?<div class="mcq" data-a="0"><button class="opt">Past simple</button><button class="opt">Present perfect</button><button class="opt">Future simple</button></div></li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">5</div><div class="ins">Now write your answer to the council task. Write paragraph by paragraph. You should write at least 150 words.<small>Choose your body split first. The guide below each box will change.</small></div></div>
+    <div class="mcq" id="splitPick"><button class="opt sel" data-s="time">🕒 Split by time (Years 1–2 / Years 3–4)</button><button class="opt" data-s="var">👥 Split by variable (money / members)</button></div>
+    <div class="writebox">
+      <label>① Introduction <span class="guide" data-g="intro"></span></label><textarea class="para-in" id="wp1" placeholder="The line graph illustrates…"></textarea>
+      <label>② Overview <span class="guide" data-g="over"></span></label><textarea class="para-in" id="wp2" placeholder="Overall, …"></textarea>
+      <label>③ Body 1 <span class="guide" data-g="b1"></span></label><textarea class="para-in" id="wp3" placeholder=""></textarea>
+      <label>④ Body 2 <span class="guide" data-g="b2"></span></label><textarea class="para-in" id="wp4" placeholder=""></textarea>
+    </div>
+    <p>Total words: <span class="wc" id="wc">0</span> / 150</p>
+    <div class="check-list small">
+      <b>✅ Checklist</b>
+      <label><input type="checkbox"> I paraphrased the task (gave money TO book clubs)</label>
+      <label><input type="checkbox"> My overview has the main features and no numbers</label>
+      <label><input type="checkbox"> I used at least 2 of the 4 structures for describing change</label>
+      <label><input type="checkbox"> I compared money and members (whereas, meanwhile, in contrast)</label>
+      <label><input type="checkbox"> I used the past simple and correct prepositions</label>
+      <label><input type="checkbox"> My adverbs are spelled correctly</label>
+    </div>
+    <details class="reveal"><summary>Model answer A: split by time</summary><div>
+      <p><button class="say" data-say-id="modelA"></button> <span class="small muted">Listen</span></p>
+      <div id="modelA">
+      <p>The line graph illustrates how much money a city council gave to book clubs over a four-year period, and how many people were members of these clubs.</p>
+      <p><span class="hl">Overall</span>, both the amount of money and the number of members <span class="hl">increased</span> over the four years. The most noticeable changes happened <span class="hl">after Year 2</span>, when both figures <span class="hl">rose sharply</span>.</p>
+      <p><span class="hl">In Years 1 and 2</span>, the changes were small. The council's donations <span class="hl">rose slightly</span> from about £21,000 to £23,500, <span class="hl">while</span> membership <span class="hl">fell a little</span> from around 8,500 to 7,000.</p>
+      <p><span class="hl">However, from Year 3 onwards</span>, both figures changed dramatically. Donations <span class="hl">rose sharply</span>, <span class="hl">reaching a peak of</span> £40,000 in Year 3, <span class="hl">before falling</span> to £35,000 in Year 4. <span class="hl">Meanwhile</span>, the number of book club members <span class="hl">increased rapidly</span> to about 13,000 in Year 3 and <span class="hl">continued to rise</span> to around 16,000 <span class="hl">by the end of the period</span>. <span class="hl">Interestingly</span>, membership kept growing <span class="hl">even when</span> the council gave less money.</p>
+      </div><p class="small muted">≈ 170 words</p>
+    </div></details>
+    <details class="reveal"><summary>Model answer B: split by variable</summary><div>
+      <div id="modelB">
+      <p>The graph shows the amount of money that a city council donated to book clubs over four years, together with the number of book club members.</p>
+      <p>Overall, there was an upward trend in both figures, although donations fell in the final year while membership continued to grow.</p>
+      <p><span class="hl">Looking first at the money</span>, the council gave around £21,000 in Year 1. This figure <span class="hl">increased slightly</span> to £23,500 in Year 2. <span class="hl">Year 3 saw a dramatic rise</span> to £40,000, <span class="hl">the highest point</span> on the graph. However, donations <span class="hl">dropped by</span> £5,000 to £35,000 in Year 4.</p>
+      <p><span class="hl">As for membership</span>, there were about 8,500 members in Year 1, but this number <span class="hl">decreased slightly</span> to 7,000 in Year 2. <span class="hl">After that</span>, it <span class="hl">rose sharply</span> to around 13,000 in Year 3 and <span class="hl">kept increasing</span>, <span class="hl">reaching</span> about 16,000 in Year 4, <span class="hl">more than double</span> the figure two years earlier.</p>
+      </div><p class="small muted">≈ 160 words</p>
+    </div></details>
+  </div>
+</section>
+
+<!-- ================= GRAMMAR ================= -->
+<section class="page" id="p-grammar">
+  <div class="sec-head">
+    <div class="kicker">Workbook · Grammar</div>
+    <h2>Prepositions to describe graphs</h2>
+    <p>Look at the graph of ebook reader sales. Revise Theory 6 if you need help.</p>
+  </div>
+  <div class="chart-wrap" id="chWidget"></div>
+  <div class="card ex" id="g1">
+    <div class="ex-head"><div class="num">1</div><div class="ins">Complete the paragraph with the prepositions from the box. In some cases, more than one preposition may be possible.</div></div>
+    <div class="box-word"><span>between</span><span>during</span><span>in</span><span>for</span><span>from</span><span>over</span></div>
+    <p style="line-height:2.3">The graph shows ebook reader sales for a small electronics company <select class="gap" data-a="over|during|for" data-opts="G1"></select> a one-year period. Sales rose <select class="gap" data-a="between" data-opts="G1"></select> January and March. Then they fell <select class="gap" data-a="from" data-opts="G1"></select> April to June. They went up again <select class="gap" data-a="during|over|in" data-opts="G1"></select> the summer, but fell again <select class="gap" data-a="in|from|during" data-opts="G1"></select> October. They continued falling <select class="gap" data-a="for|over|during|in" data-opts="G1"></select> the last two months of the year. Overall, ebook reader sales fluctuated considerably <select class="gap" data-a="in|during|over" data-opts="G1"></select> 2011.</p>
+  </div>
+  <div class="card ex" id="g2">
+    <div class="ex-head"><div class="num">2</div><div class="ins">Complete sentences 1–5 using the information in the graph and the prepositions from the box.</div></div>
+    <div class="box-word"><span>at</span><span>by</span><span>from</span><span>in</span><span>of</span><span>to</span></div>
+    <ol class="q" style="line-height:2.3">
+      <li><b>January–March:</b> There was a rise <select class="gap" data-a="in" data-opts="G2"></select> sales of ebook readers.</li>
+      <li><b>January–March:</b> Sales of ebook readers saw an increase <select class="gap" data-a="of" data-opts="G2"></select> 100%.</li>
+      <li><b>April–June:</b> Sales fell <select class="gap" data-a="by" data-opts="G2"></select> 20.</li>
+      <li><b>July–September:</b> Sales of readers rose <select class="gap" data-a="from" data-opts="G2"></select> 90 a month <select class="gap" data-a="to" data-opts="G2"></select> 130 a month.</li>
+      <li>Sales peaked <select class="gap" data-a="at" data-opts="G2"></select> 130.</li>
+    </ol>
+  </div>
+  <div class="card ex" id="g3">
+    <div class="ex-head"><div class="num">3</div><div class="ins">Challenge: describe the same graph using <b>4 different structures</b>. Complete each sentence with ONE word.<small>See Theory 3.</small></div></div>
+    <ol class="q" style="line-height:2.3">
+      <li>Sales <input class="gap" data-a="rose|increased|grew|climbed"> sharply between July and September.</li>
+      <li>There was a sharp <input class="gap" data-a="rise|increase"> in sales between July and September.</li>
+      <li>The period between July and September <input class="gap" data-a="saw|witnessed"> a sharp rise in sales.</li>
+      <li>The company <input class="gap" data-a="experienced|saw"> a sharp increase in sales between July and September.</li>
+      <li>Sales rose sharply, <input class="gap" data-a="reaching|hitting"> a peak of 130 in September.</li>
+      <li>Sales then fell dramatically and <input class="gap" data-a="hit|reached"> a low of 50 in December.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= SPELLING ================= -->
+<section class="page" id="p-spell">
+  <div class="sec-head">
+    <div class="kicker">Workbook · Spelling</div>
+    <h2>Forming adverbs from adjectives</h2>
+    <p>Remember: most adjectives + <b>-ly</b> · <b>-y → -ily</b> · <b>-le → -ly</b> · <b>-ic → -ically</b> · <b>-l → -lly</b></p>
+  </div>
+  <div class="card ex" id="s1">
+    <div class="ex-head"><div class="num">1</div><div class="ins">Complete these sentences with an adverb form of the adjectives in brackets.</div></div>
+    <ol class="q" style="line-height:2.3">
+      <li>Nobody will understand you unless you speak more <span class="eg">clearly</span> (clear).</li>
+      <li>Some books are <input class="gap" data-a="incredibly"> (incredible) expensive.</li>
+      <li>I'm sorry, but I've <input class="gap" data-a="accidentally"> (accident) broken your camera.</li>
+      <li>It's <input class="gap" data-a="extremely"> (extreme) hard to concentrate with so much noise going on.</li>
+      <li>She stared at me <input class="gap" data-a="angrily"> (angry) and left the room.</li>
+      <li>We've studied your figures <input class="gap" data-a="carefully"> (careful) and can't find any mistakes.</li>
+      <li>When we discovered what the problem was, we <input class="gap" data-a="hastily"> (hasty) organised a meeting to deal with it.</li>
+      <li>The door opens <input class="gap" data-a="automatically"> (automatic) as you approach it.</li>
+      <li>If we think about the problem <input class="gap" data-a="logically"> (logical), I'm sure we'll find a solution.</li>
+      <li>He looked at me <input class="gap" data-a="sympathetically"> (sympathetic) and asked if I was OK.</li>
+    </ol>
+    <details class="reveal"><summary>Which rule? (explanations)</summary><div class="small">incredible → incredib<b>ly</b> (-le → -ly) · accident → accident<b>ally</b> (noun → -ally) · extreme → extreme<b>ly</b> (keep the -e!) · angry → angr<b>ily</b> (-y → -ily) · careful → careful<b>ly</b> (-l → -lly) · hasty → hast<b>ily</b> · automatic → automatic<b>ally</b> (-ic → -ically) · logical → logical<b>ly</b> · sympathetic → sympathetic<b>ally</b></div></details>
+  </div>
+  <div class="card ex" id="s2">
+    <div class="ex-head"><div class="num">2</div><div class="ins">Graph words: write the adverb.</div></div>
+    <ol class="q" style="line-height:2.3">
+      <li>dramatic → <input class="gap" data-a="dramatically"></li>
+      <li>steady → <input class="gap" data-a="steadily"></li>
+      <li>considerable → <input class="gap" data-a="considerably"></li>
+      <li>gradual → <input class="gap" data-a="gradually"></li>
+      <li>significant → <input class="gap" data-a="significantly"></li>
+      <li>gentle → <input class="gap" data-a="gently"></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= SPEAKING ================= -->
+<section class="page" id="p-speak">
+  <div class="sec-head">
+    <div class="kicker">Speaking practice test</div>
+    <h2>Bookshops, libraries &amp; book clubs</h2>
+    <p>Practise like a real test: 1 minute to prepare, 2 minutes to speak, then answer the Part 3 questions. Record yourself, listen back and write your answers.</p>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">P2</div><div class="ins">Speaking Part 2</div></div>
+    <div class="grid2">
+      <div class="cue">
+        <h4 class="tts">Describe a bookshop or library that you like to visit.</h4>
+        <div>You should say:</div>
+        <ul>
+          <li class="tts">where it is</li>
+          <li class="tts">what it looks like</li>
+          <li class="tts">what you usually do there</li>
+        </ul>
+        <div class="tts">and explain why you like going there.</div>
+      </div>
+      <div>
+        <div class="timer" id="timer1">
+          <div><div class="lbl" id="t1lbl">Ready</div><div class="clock" id="t1clock">1:00</div></div>
+          <button class="btn" data-t="60" data-l="⏳ Making notes (1 min)">Notes 1:00</button>
+          <button class="btn" data-t="120" data-l="🎤 Speaking (2 min)">Talk 2:00</button>
+          <button class="btn" data-t="0">Stop</button>
+        </div>
+        <p class="small muted">Tip: start the 2-minute timer and the recorder at the same time.</p>
+      </div>
+    </div>
+    <h4>📝 My notes (1 minute)</h4>
+    <div class="notes-grid">
+      <div><label>Where is it?</label><textarea placeholder="near my school, in the city centre…"></textarea></div>
+      <div><label>What does it look like?</label><textarea placeholder="cosy, spacious, shelves, quiet…"></textarea></div>
+      <div><label>What do you do there?</label><textarea placeholder="browse, borrow, read, study…"></textarea></div>
+      <div><label>Why do you like it?</label><textarea placeholder="atmosphere, discounts, helpful staff…"></textarea></div>
+    </div>
+    <h4>🧰 Useful language <span class="small muted">(click to listen)</span></h4>
+    <div class="chips">
+      <span class="chip tts">I'd like to talk about…</span><span class="chip tts">It's located in…</span><span class="chip tts">It's a cosy little bookshop</span><span class="chip tts">The shelves are full of…</span><span class="chip tts">I usually browse for…</span><span class="chip tts">I came across it when…</span><span class="chip tts">It has a peaceful atmosphere</span><span class="chip tts">Students get a discount</span><span class="chip tts">I can get lost in a book for hours</span><span class="chip tts">The main reason I like it is that…</span><span class="chip tts">So, to finish off, …</span>
+    </div>
+    <h4>🎙️ Record your 2-minute talk</h4>
+    <div class="rec" data-max="140"><span class="dot"></span><button class="btn recBtn">🎙️ Record my talk</button><button class="btn playBtn" disabled>▶️ Play back</button><a class="btn dlBtn" hidden download="My Part 2 talk.webm">⬇️ Save recording</a><span class="small muted recMsg">Stops automatically after 2 min 20 s.</span></div>
+    <div class="grid2" style="margin-top:12px">
+      <div class="check-list">
+        <b>🎧 Self-check: did I…</b>
+        <label><input type="checkbox"> start with a short introduction phrase?</label>
+        <label><input type="checkbox"> talk about all 4 points?</label>
+        <label><input type="checkbox"> keep going for (almost) 2 minutes?</label>
+        <label><input type="checkbox"> use at least 5 words from the vocabulary bank?</label>
+        <label><input type="checkbox"> give reasons and examples?</label>
+        <label><input type="checkbox"> finish with a concluding sentence?</label>
+      </div>
+      <div>
+        <label class="acc">⭐ One thing I did well:</label><input class="txt" placeholder="I used…">
+        <label class="acc" style="display:block;margin-top:8px">🛠 One thing to improve next time:</label><input class="txt" placeholder="Next time, I will…">
+      </div>
+    </div>
+    <h4>✍️ Write your talk (about 180–220 words)</h4>
+    <textarea id="p2talk" style="min-height:200px" placeholder="I'd like to talk about…"></textarea>
+    <p class="small">Word count: <span class="wc" id="p2wc">0</span></p>
+    <details class="reveal"><summary>Sample answer</summary><div>
+      <p><button class="say" data-say-id="p2sample"></button> <span class="small muted">Listen</span></p>
+      <div id="p2sample">
+        <p><span class="hl">I'd like to talk about</span> a small bookshop called “Book Corner”, which is <span class="hl">located</span> just ten minutes from my school, on a quiet street <span class="hl">opposite</span> a park.</p>
+        <p>It isn't very big, but it's really <span class="hl">cosy</span>. There are wooden <span class="hl">shelves</span> from the floor to the ceiling, full of novels, comics and English books, and there are a few soft chairs near the window where you can sit and read. It also has a tiny café, so it always smells of coffee and old paper.</p>
+        <p>I usually go there on Saturday afternoons. I like to <span class="hl">browse</span> the shelves for new <span class="hl">bestsellers</span>, and sometimes I buy <span class="hl">second-hand</span> books because they are much cheaper. If I don't want to buy anything, I just sit in a corner and <span class="hl">get lost in a book</span> for an hour or two.</p>
+        <p><span class="hl">The main reason I like it is</span> the <span class="hl">peaceful atmosphere</span>. My house is quite noisy, so this bookshop is the perfect place to relax after a busy week of studying. The owner is also very friendly, and students get a ten percent <span class="hl">discount</span>, which is a big help. <span class="hl">So, to finish off</span>, it's my favourite place in my town, and I'd <span class="hl">recommend</span> it to anyone who loves reading.</p>
+      </div>
+    </div></details>
+  </div>
+
+  <div class="card">
+    <div class="ex-head"><div class="num">P3</div><div class="ins">Speaking Part 3: discussion<small>For each question: think of ideas → record a 30–45 second answer → write your answer (Opinion → Reasons → Example).</small></div></div>
+    <div class="tip small">💡 Give <b>general</b> answers, not personal stories. Use opinion phrases (<i>In my view…, I'd say that…</i>) and reason phrases (<i>One reason is that…, This is because…</i>).</div>
+    <div id="p3qs"></div>
+  </div>
+</section>
+
+<!-- ================= GAME ================= -->
+<section class="page" id="p-game">
+  <div class="sec-head">
+    <div class="kicker">Vocabulary game</div>
+    <h2>Vocabulary game</h2>
+    <p>10 questions per round from this week's vocabulary bank. Play each mode, then submit your best scores.</p>
+  </div>
+  <div class="game">
+    <div class="mcq" style="justify-content:center" id="gmodes">
+      <button class="opt sel" data-m="listen">🎧 Listen &amp; choose</button>
+      <button class="opt" data-m="meaning">📖 Guess from the definition</button>
+      <button class="opt" data-m="gap">✏️ Complete the sentence</button>
+    </div>
+    <div class="progress"><i id="gprog"></i></div>
+    <div class="qbox" id="gbox"></div>
+  </div>
+</section>
+
+<!-- ================= SUBMIT ALL ================= -->
+<section class="page" id="p-final">
+  <div class="sec-head">
+    <div class="kicker">Finish</div>
+    <h2>📦 Submit the whole homework</h2>
+    <p>Check your progress below, then send all sections to your teacher in <b>one email</b>. After you submit, all answers and model answers unlock.</p>
+  </div>
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+      <h3 style="margin:0">📊 My homework summary</h3>
+      <button class="btn" id="refreshFinal">↻ Refresh</button>
+    </div>
+    <div class="tablewrap"><table class="t" id="finalTable"></table></div>
+    <div class="total-bar" id="finalTotal"></div>
+    <div id="finalWarn" class="small"></div>
+  </div>
+  <div class="card submit-all">
+    <h3>📤 Send everything to your teacher</h3>
+    <div class="sub-row"><input class="txt stuName" placeholder="Your full name" autocomplete="name"><button class="btn primary big" id="submitAll">📦 Submit the whole homework</button></div>
+    <div class="sub-status small" id="allStatus"></div>
+    <div id="allBackup"></div>
+  </div>
+</section>
+
+</main>
+
+<footer>Homework based on <i>Complete IELTS Bands 4–5 Workbook</i> (Writing Task 1, Grammar, Spelling) · Audio uses your browser's voices. Chrome or Edge recommended.</footer>
+
+<div class="modal" id="fcModal">
+  <div class="fc">
+    <div class="fc-card" id="fcCard">
+      <div class="fc-face" id="fcFront"></div>
+      <div class="fc-face fc-back" id="fcBack"></div>
+    </div>
+    <div class="fc-nav">
+      <button class="btn" id="fcPrev">◀ Prev</button>
+      <span id="fcPos"></span>
+      <button class="btn" id="fcShuffle">🔀</button>
+      <button class="btn" id="fcNext">Next ▶</button>
+      <button class="btn" id="fcClose">✕</button>
+    </div>
+  </div>
+</div>
+<div class="modal" id="nameModal">
+  <div class="name-box">
+    <div style="font-size:42px">👋</div>
+    <h2 style="margin:4px 0">Welcome!</h2>
+    <p class="muted">Please type your <b>full name</b>. Your teacher needs it to know whose homework this is.</p>
+    <input class="txt stuName" id="modalName" placeholder="e.g. Nguyen Van An" autocomplete="name">
+    <button class="btn primary big" id="nameSave" style="margin-top:12px;width:100%">✔ Start my homework</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const CATS={"intro": ["🧾 Introduction & topic words", "#0891b2"], "trend": ["📈 Trends", "#2563eb"], "degree": ["⚡ Degree of change", "#dc2626"], "time": ["⏱️ Time & sequence", "#7c3aed"], "compare": ["⚖️ Comparing & contrasting", "#65a30d"], "numbers": ["🔢 Numbers & approximation", "#d97706"], "speak": ["🗣️ Speaking: bookshops, libraries & book clubs", "#c2337a"]};
+const RAW=[["graph", "noun", "/ɡræf/ , /ɡrɑːf/", "intro", [["a planned drawing, using lines or curves, that shows how two or more sets of numbers are related", "đồ thị", "The graph shows the changes in student numbers.|a line graph"]], "a line graph · plot a graph"], ["chart", "noun, verb", "/tʃɑːt/", "intro", [["(noun) a page or sheet with information in the form of diagrams, lists of figures, etc.", "biểu đồ", "According to the chart, funding rose every year.|a bar chart / a pie chart"], ["(noun) the charts: a weekly list of the most popular songs", "bảng xếp hạng (âm nhạc)", "Her new song is number one in the charts."], ["(verb) to record or follow the progress or development of something", "theo dõi, ghi lại", "The study charts the changes in reading habits."]], "a bar chart · a pie chart · a flow chart"], ["figure", "noun", "/ˈfɪɡə(r)/", "intro", [["a number representing a particular amount, especially one given in official information", "số liệu", "Although the figure for graduates is lower, it has also increased.|The figures remained stable for a year."], ["a person of the type mentioned, especially an important one", "nhân vật", "Ho Chi Minh is an important historical figure."], ["the shape of the human body", "vóc dáng", "She has a slim figure."]], "the figure for + N · sales figures"], ["data", "noun", "/ˈdeɪtə/", "intro", [["facts or information, especially when examined and used to find out things", "dữ liệu", "The data shows that girls read more than boys."]], "data is / data are · uncountable in everyday English"], ["illustrate", "verb", "/ˈɪləstreɪt/", "intro", [["to show something; to make the meaning of something clearer by using examples, pictures, etc.", "minh hoạ, thể hiện", "The line graph illustrates how many books were read."], ["to draw pictures for a book", "vẽ tranh minh hoạ", "The book was illustrated by a young artist."]], "= show, depict"], ["overview", "noun", "/ˈəʊvəvjuː/", "intro", [["a general description of something that gives the main ideas without details", "phần tổng quan", "It is important to include an overview of the graph."]], "Writing Task 1: the overview = the 2–3 main trends"], ["overall", "adv, adj", "/ˌəʊvərˈɔːl/", "intro", [["generally; when everything is considered", "nhìn chung, tổng thể", "Overall, sales fell in 2009.|Overall, there has been a downward trend."]], "use it to start your overview"], ["period", "noun", "/ˈpɪəriəd/", "intro", [["a particular length of time", "khoảng thời gian, giai đoạn", "The graph shows changes over a one-year period."], ["a lesson in school", "tiết học", "We have English in the second period."]], "over a ten-year period"], ["funding", "noun", "/ˈfʌndɪŋ/", "intro", [["money for a particular purpose, especially from a government", "kinh phí, nguồn tài trợ", "Government funding for schools rose from 3.6 to 9.7 billion dollars."]], "government funding · fund (v)"], ["axis", "noun", "/ˈæksɪs/", "intro", [["a fixed line against which the positions of points are measured, especially on a graph", "trục (đồ thị)", "The vertical axis shows the number of books."]], "plural: axes /ˈæksiːz/"], ["give information about", "phrase", "/ɡɪv ˌɪnfəˈmeɪʃn əˈbaʊt/", "intro", [["to show or tell facts about something; a common way to paraphrase 'show' in Task 1", "cung cấp thông tin về", "The graph gives information about the number of customers visiting a bookshop.|The chart gives information about council donations to book clubs."]], "= show · illustrate · present"], ["customer", "noun", "/ˈkʌstəmə(r)/", "intro", [["a person or an organization that buys something from a shop or business", "khách hàng", "Customer numbers rose sharply in July.|The bookshop had about 1,800 customers in July."]], "customer numbers = the number of customers"], ["visit", "verb, noun", "/ˈvɪzɪt/", "intro", [["(verb) to go to see a person or a place for a period of time", "ghé thăm, đến", "The graph shows the number of customers visiting a bookshop."], ["(noun) an occasion of going somewhere or of looking at a website", "lượt ghé thăm, lượt truy cập", "The number of visits to the library website doubled."]], "visitor (n) = khách tham quan"], ["council", "noun", "/ˈkaʊnsl/", "intro", [["a group of people who are elected to manage the affairs of a city, county, etc.", "hội đồng (thành phố, quận)", "The graph shows how much money a city council gave to book clubs.|The local council plans to open a new library."], ["a group of people chosen to give advice or make rules", "hội đồng (cố vấn)", "She is on the student council at her school."]], "the city / local council · ⚠️ council ≠ counsel (lời khuyên)"], ["donation", "noun", "/dəʊˈneɪʃn/", "intro", [["something, especially money, that is given to a person or an organization to help them", "khoản quyên góp, khoản tài trợ", "Council donations to book clubs rose sharply in Year 3.|The library depends on donations from local businesses."]], "make a donation to · donate (v) /dəʊˈneɪt/"], ["book club", "noun", "/ˈbʊk klʌb/", "intro", [["a group of people who meet regularly to discuss books they have read", "câu lạc bộ đọc sách", "She joined a book club to meet people who love reading.|The number of book club members rose rapidly in Year 3."], ["a company that sells books cheaply to its members, often by post or online", "câu lạc bộ mua sách (theo hình thức hội viên)", "My aunt buys novels from a book club every month."]], "join / start a book club"], ["member", "noun", "/ˈmembə(r)/", "intro", [["a person who belongs to a group, a club or an organization", "thành viên, hội viên", "The number of book club members fell slightly in Year 2.|Library members can borrow ten books at a time."]], "membership (n) = tư cách hội viên; số hội viên"], ["sales", "noun", "/seɪlz/", "intro", [["the number of items sold", "doanh số, lượng hàng bán ra", "Sales of ebook readers peaked at 130 in September.|Sales rose between January and March."], ["(sale) an occasion when a shop sells its goods at lower prices than usual", "đợt giảm giá", "There's a big sale at the bookshop this weekend."]], "sales of + N · for sale = đang bán · on sale = đang giảm giá"], ["amount of money", "phrase", "/əˈmaʊnt əv ˈmʌni/", "intro", [["how much money there is; used because money is uncountable", "số tiền", "The amount of money given to book clubs reached £40,000.|The amount of money spent on books has increased."]], "⚠️ the amount of money (NOT the number of money)"], ["e-reader", "noun", "/ˈiː riːdə(r)/", "intro", [["a small electronic device for reading e-books", "máy đọc sách điện tử", "Sales of e-readers fluctuated considerably in 2011.|I read on my e-reader every night."]], "also: ebook reader"], ["electronics", "noun", "/ɪˌlekˈtrɒnɪks/", "intro", [["electronic devices such as phones, computers and e-readers; the technology used to make them", "đồ điện tử; ngành điện tử", "The graph shows sales for a small electronics company."]], "an electronics store / company · electronic (adj)"], ["receive", "verb", "/rɪˈsiːv/", "intro", [["to get or accept something that somebody sends or gives to you", "nhận", "Book clubs received money from the city council.|Schools in Australia received 9.7 billion dollars."]], "⚠️ The council GAVE money; the book clubs RECEIVED it. Read the task carefully!"], ["fund", "verb, noun", "/fʌnd/", "intro", [["(verb) to provide money for something, usually something official", "tài trợ, cấp vốn", "The council funds three book clubs in the city."], ["(noun) an amount of money that has been saved or made available for a purpose", "quỹ", "The school has a fund for buying new library books."]], "funding (n) = kinh phí"], ["increase", "verb, noun", "verb /ɪnˈkriːs/ · noun /ˈɪŋkriːs/", "trend", [["(verb) to become greater in amount, number, value, etc.", "tăng", "Student numbers increased slightly between January and March.|Funding has increased every year since 1996."], ["(noun) a rise in the amount, number or value of something", "sự tăng", "There was a slight increase in student numbers.|an increase of ten students"]], "an increase in + noun · an increase of + number · Stress: ˈincrease (n) – inˈcrease (v)"], ["rise", "verb, noun", "/raɪz/ (rose /rəʊz/, risen /ˈrɪzn/)", "trend", [["(verb) to increase in amount or number", "tăng lên", "Unemployment rose to 10 percent in 2010.|The number of e-books sold has risen dramatically."], ["(noun) an increase in an amount, a number or a level", "sự tăng", "There was a dramatic rise in numbers over the next three months."], ["(verb) (of the sun or moon) to appear above the horizon", "mọc (mặt trời)", "The sun rises in the east."]], "⚠️ rise (no object) ≠ raise (+ object: raise prices)"], ["grow", "verb", "/ɡrəʊ/ (grew /ɡruː/, grown /ɡrəʊn/)", "trend", [["to increase in size, number, strength or quality", "tăng trưởng, tăng lên", "The number of online readers grew steadily."], ["(of plants) to develop; to make plants develop", "mọc, trồng", "My grandmother grows vegetables in her garden."]], "growth (n)"], ["climb", "verb", "/klaɪm/", "trend", [["to increase in value or amount, often slowly", "tăng dần, leo lên", "Since then, the figure has continued to climb."], ["to go up something towards the top", "leo, trèo", "We climbed Fansipan last summer."]], "⚠️ silent 'b': /klaɪm/"], ["go up", "phrasal verb", "/ˌɡəʊ ˈʌp/", "trend", [["to rise or increase", "tăng lên", "The price of books went up last year."]], "more informal than 'increase'"], ["soar", "verb", "/sɔː(r)/", "trend", [["to rise very quickly to a high level", "tăng vọt", "Sales soared after the film came out."], ["to fly very high in the air", "bay vút lên", "An eagle soared above the mountains."]], "soar to a record high"], ["double", "verb", "/ˈdʌbl/", "trend", [["to become, or make something, twice as much or as many", "tăng gấp đôi", "The number of books read by girls doubled between 2010 and 2011."]], "triple = become three times as much · halve = reduce by 50%"], ["decrease", "verb, noun", "verb /dɪˈkriːs/ · noun /ˈdiːkriːs/", "trend", [["(verb) to become smaller in size, number, etc.", "giảm", "Numbers decreased gradually from August to December."], ["(noun) the process of reducing something; the amount reduced", "sự giảm", "There was a gradual decrease in numbers."]], "a decrease in + noun · Stress: ˈdecrease (n) – deˈcrease (v)"], ["fall", "verb, noun", "/fɔːl/ (fell /fel/, fallen /ˈfɔːlən/)", "trend", [["(verb) to decrease in amount, number or strength", "giảm", "From June to August, numbers fell to 120 students.|Illiteracy has fallen to 18 percent."], ["(noun) a decrease in size, number, rate, etc.", "sự giảm", "There was a sharp fall in numbers after June."], ["(verb) to drop down towards the ground", "ngã, rơi", "The book fell off the table."], ["(noun, NAmE) the season between summer and winter", "mùa thu (Anh–Mỹ)", "School starts in the fall."]], "a fall in + N · fall by / to"], ["decline", "verb, noun", "/dɪˈklaɪn/", "trend", [["(verb / noun) to become smaller, fewer or weaker; a continuous decrease", "suy giảm; sự suy giảm", "From 1970 to 2002, the decline was more rapid.|Newspaper sales have declined steadily."], ["(verb) to refuse politely", "từ chối (lịch sự)", "She declined the invitation to the party."]], "a decline in + N · in decline"], ["drop", "verb, noun", "/drɒp/", "trend", [["(verb / noun) to fall or become lower; a fall in amount", "giảm; sự sụt giảm", "Sales dropped sharply to 5,000 the next month.|There was a small drop in numbers."], ["(verb) to let something fall", "làm rơi", "Be careful not to drop the laptop."], ["(verb) to take somebody somewhere in a car and leave them there", "cho xuống xe, đưa đến", "My dad drops me off at school every morning."]], "drop to / by · a drop in + N"], ["go down", "phrasal verb", "/ˌɡəʊ ˈdaʊn/", "trend", [["to become lower in price, level, etc.", "giảm xuống", "The number of readers has gone down."]], "more informal than 'decrease'"], ["plummet", "verb", "/ˈplʌmɪt/", "trend", [["to fall suddenly and quickly from a high level", "giảm mạnh, lao dốc", "Sales plummeted after September."]], "very strong: for a very sudden, large fall"], ["halve", "verb", "/hɑːv/", "trend", [["to reduce something by a half", "giảm một nửa", "The number of illiterate adults has almost halved since 1970."], ["to divide something into two equal parts", "chia đôi", "Halve the apple."]], "⚠️ silent 'l'"], ["peak", "verb, noun", "/piːk/", "trend", [["(verb) to reach the highest point or value", "đạt đỉnh", "In June, numbers peaked at 225 students."], ["(noun) the point when something is at its highest level", "đỉnh điểm", "Enrolments reached a peak of 225 in June."], ["(noun) the pointed top of a mountain", "đỉnh núi", "The peak of the mountain was covered in snow."]], "peak at + number · reach a peak of + number"], ["reach", "verb", "/riːtʃ/", "trend", [["to increase to a particular level, amount, etc.", "đạt tới", "The percentage reached 10 percent in 2010."], ["to arrive at a place", "đến nơi", "We reached Hanoi at midnight."], ["to stretch your hand to touch or take something", "với tới", "I can't reach the top shelf."]], "reach a peak / a high / a low"], ["fluctuate", "verb", "/ˈflʌktʃueɪt/", "trend", [["to change frequently in size, amount, quality, etc., especially from one extreme to another", "dao động, lên xuống thất thường", "Ebook sales fluctuated during the year."]], "fluctuation (n) /ˌflʌktʃuˈeɪʃn/ · a lot of fluctuation"], ["remain stable", "phrase", "/rɪˈmeɪn ˈsteɪbl/", "trend", [["to stay at the same level without changing", "giữ ổn định", "In 2006, figures remained stable for a year.|Profits remained stable at five million dollars."]], "= stay the same · remain constant"], ["level off", "phrasal verb", "/ˌlevl ˈɒf/", "trend", [["to stop rising or falling and stay at a steady level", "chững lại, đi ngang", "After a sharp rise, sales levelled off at around 8,000."]], "= level out"], ["recover", "verb", "/rɪˈkʌvə(r)/", "trend", [["to return to a normal level after a fall", "phục hồi", "Sales fell in June but recovered in September."], ["to get well again after an illness", "hồi phục (sức khoẻ)", "She recovered quickly after the operation."]], "recovery (n)"], ["trend", "noun", "/trend/", "trend", [["a general direction in which a situation is changing", "xu hướng", "There was a general upward trend in government funding."], ["a new fashion", "trào lưu, mốt", "Reading on phones is a growing trend among teenagers."]], "an upward / a downward trend · a trend in + N"], ["upward / downward", "adj", "/ˈʌpwəd/ · /ˈdaʊnwəd/", "trend", [["moving or pointing towards a higher / lower position", "đi lên / đi xuống", "Overall, there has been a downward trend in world illiteracy.|There has been an upward trend in unemployment."]], "an upward trend · a downward trend"], ["growth", "noun", "/ɡrəʊθ/", "trend", [["an increase in the size, amount or degree of something", "sự tăng trưởng", "There has been rapid growth in e-book sales."], ["the process of a person or plant developing", "sự phát triển, lớn lên", "Sleep is important for children's growth."]], "growth in + N"], ["overtake", "verb", "/ˌəʊvəˈteɪk/ (overtook, overtaken)", "trend", [["to become greater in number, amount or importance than something else", "vượt lên, vượt qua", "Girls overtook boys after 2011.|E-book sales may overtake printed book sales one day."], ["to go past a moving vehicle or person ahead of you", "vượt (xe)", "Never overtake on a bend."]], "⚠️ overtook (NOT overtaked)"], ["surpass", "verb", "/səˈpɑːs/", "trend", [["to do or be better or greater than somebody or something", "vượt qua, vượt trội", "Sales in September surpassed the March peak.|Girls eventually surpassed boys."]], "formal · surpass that for + N"], ["exceed", "verb", "/ɪkˈsiːd/", "trend", [["to be greater than a particular number or amount", "vượt quá", "Donations exceeded £35,000 in Year 3."], ["to do more than the law or a rule allows", "vượt quá (giới hạn)", "He was fined for exceeding the speed limit."]], "exceed + number · excessive (adj)"], ["hit a low", "phrase", "/ˌhɪt ə ˈləʊ/", "trend", [["to reach the lowest point or level", "chạm đáy, xuống mức thấp nhất", "Ebook reader sales hit a low of 50 in December.|Membership hit a low at the end of Year 2."]], "hit a low / a high / a peak · ⇄ hit a high"], ["see / witness", "verb", "/siː/ · /ˈwɪtnəs/", "trend", [["(of a period of time) to be the time when something happens", "(thời điểm) chứng kiến, có", "July saw a sharp rise in customer numbers.|Year 3 witnessed a dramatic increase in donations."], ["(witness) to see something happen, especially a crime or an accident", "chứng kiến (sự việc)", "Did anyone witness the accident?"]], "Time + saw/witnessed + a + adj + noun + in + N  ← a great structure for band 6"], ["experience", "verb, noun", "/ɪkˈspɪəriəns/", "trend", [["(verb) to have a particular situation affect you or happen to you", "trải qua", "The bookshop experienced a sharp rise in customers in July."], ["(noun) the knowledge and skill that you have gained through doing something", "kinh nghiệm", "She has a lot of experience of working in bookshops."]], "Subject + experienced + a + adj + noun"], ["pick up", "phrasal verb", "/ˌpɪk ˈʌp/", "trend", [["to get better or increase after a bad period", "tăng trở lại, khởi sắc", "Sales picked up again in July."], ["to lift somebody or something from a surface", "nhặt lên", "Please pick up the books on the floor."], ["to go somewhere in a car to collect somebody", "đón (ai đó)", "My mum picks me up from school at five."]], "informal · = recover"], ["rebound", "verb", "/rɪˈbaʊnd/", "trend", [["to rise again after a fall", "tăng trở lại, phục hồi", "Customer numbers fell in August but rebounded in September."]], "= recover · pick up"], ["dramatic / dramatically", "adj / adv", "/drəˈmætɪk/ · /drəˈmætɪkli/", "degree", [["(of a change) sudden, very great and noticeable", "đột ngột và rất lớn, mạnh", "There was a dramatic rise in numbers.|Unemployment has risen dramatically since 2007."], ["exciting and impressive; connected with the theatre", "kịch tính; thuộc về kịch", "The film has a dramatic ending."]], "-ic → -ically"], ["sharp / sharply", "adj / adv", "/ʃɑːp/ · /ˈʃɑːpli/", "degree", [["(of a change) sudden and rapid", "đột ngột, mạnh", "After that, there was a sharp fall in numbers.|Sales dropped sharply in October."], ["having a fine edge or point that can cut", "sắc, nhọn", "Be careful – that knife is very sharp."], ["quick to notice or understand things", "sắc sảo, nhanh trí", "She has a sharp mind."]], "a sharp rise / fall / increase / decrease"], ["significant / significantly", "adj / adv", "/sɪɡˈnɪfɪkənt/ · /sɪɡˈnɪfɪkəntli/", "degree", [["large or important enough to have an effect or be noticed", "đáng kể", "There was a significant increase in funding.|Girls read significantly more books than boys."], ["having a special or important meaning", "có ý nghĩa quan trọng", "2008 was a significant year for the school."]], "⇄ insignificant"], ["considerable / considerably", "adj / adv", "/kənˈsɪdərəbl/ · /kənˈsɪdərəbli/", "degree", [["great in amount, size or importance", "đáng kể, khá lớn", "There was a considerable drop in sales.|Funding rose considerably after 2003."]], "-le → -ly"], ["substantial / substantially", "adj / adv", "/səbˈstænʃl/ · /səbˈstænʃəli/", "degree", [["large in amount, value or importance", "lớn, đáng kể", "There was a substantial rise in government spending."]], "formal"], ["rapid / rapidly", "adj / adv", "/ˈræpɪd/ · /ˈræpɪdli/", "degree", [["happening in a short period of time; fast", "nhanh chóng", "Spending on equipment rose rapidly.|From 1970 to 2002, the decline was more rapid."]], "⇄ slow / slowly"], ["steady / steadily", "adj / adv", "/ˈstedi/ · /ˈstedəli/", "degree", [["developing, growing, etc. gradually and in an even way", "đều đặn, ổn định", "There was a steady rise in the number of books read by boys.|The trend fell steadily from 1990 to 2010."], ["firmly fixed; not moving or shaking", "vững vàng", "Hold the ladder steady."]], "-y → -ily"], ["gradual / gradually", "adj / adv", "/ˈɡrædʒuəl/ · /ˈɡrædʒuəli/", "degree", [["happening slowly over a long period; not sudden", "từ từ, dần dần", "There was a gradual decrease in numbers from August to December.|It then increased gradually until 1996."]], "-l → -lly · ⚠️ gradually (double l)"], ["moderate / moderately", "adj / adv", "/ˈmɒdərət/ · /ˈmɒdərətli/", "degree", [["neither very large nor very small", "vừa phải, ở mức trung bình", "There was a moderate increase in sales in May."]], "a moderate rise"], ["slight / slightly", "adj / adv", "/slaɪt/ · /ˈslaɪtli/", "degree", [["very small in degree", "nhẹ, không đáng kể", "There was a slight increase in student numbers.|Student numbers increased slightly between January and March."], ["(of a person) small and thin", "mảnh khảnh", "She was a slight girl with long hair."]], "⚠️ slightly (NOT 'slighty')"], ["marginal / marginally", "adj / adv", "/ˈmɑːdʒɪnl/ · /ˈmɑːdʒɪnəli/", "degree", [["small and not important; very slight", "rất nhỏ, không đáng kể", "The figure fell marginally in 2006."]], "a marginal increase"], ["steep", "adj", "/stiːp/", "degree", [["(of a rise or fall) sudden and very big", "mạnh, dốc (tăng/giảm)", "There was a steep rise in unemployment after 2008."], ["(of a slope) rising or falling quickly", "dốc", "The road up the mountain is very steep."], ["(informal) too expensive", "đắt cắt cổ", "The prices in that bookshop are a bit steep."]], "steeply (adv)"], ["sudden / suddenly", "adj / adv", "/ˈsʌdn/ · /ˈsʌdənli/", "degree", [["happening quickly and unexpectedly", "bất ngờ, đột ngột", "There was a sudden drop in sales in October."]], "all of a sudden"], ["slow / slowly", "adj / adv", "/sləʊ/ · /ˈsləʊli/", "degree", [["not quick; taking a long time", "chậm", "Numbers rose slowly at the beginning of the year."]], "a slow rise"], ["gentle / gently", "adj / adv", "/ˈdʒentl/ · /ˈdʒentli/", "degree", [["(of a change) not sudden or extreme", "nhẹ, thoai thoải", "There was a gentle decrease from 1990 to the present."], ["calm and kind", "dịu dàng, hiền lành", "She is very gentle with small children."]], "⚠️ gentle (adj), gently (adv): NOT 'gentley'"], ["followed by", "phrase", "/ˈfɒləʊd baɪ/", "time", [["coming after something in time or order", "tiếp theo là", "There was a slight increase, followed by a sharp rise."], ["(be followed by) used in passive sentences to show sequence", "được tiếp nối bởi", "This was followed by a dramatic rise in numbers."]], "very useful for linking two trends"], ["after that / then", "adv", "/ˈɑːftə(r) ðæt/ · /ðen/", "time", [["used to show what happened next", "sau đó", "After that, there was a sharp fall in numbers.|It then rose to 9.7 billion."]], "sequence"], ["finally", "adv", "/ˈfaɪnəli/", "time", [["used to introduce the last of a list of things", "cuối cùng", "Finally, there was a gradual decrease from August to December."]], "sequence"], ["the following month", "phrase", "/ðə ˈfɒləʊɪŋ mʌnθ/", "time", [["the month after the one just mentioned", "tháng tiếp theo", "Customer numbers rose in May, but decreased slightly the following month."]], "the following year / week"], ["subsequently", "adv", "/ˈsʌbsɪkwəntli/", "time", [["afterwards; later", "sau đó", "Sales peaked in March and subsequently fell to 65 in June."]], "formal · = after that, then"], ["throughout", "prep", "/θruːˈaʊt/", "time", [["during the whole period of time", "suốt, trong suốt", "Ebook reader sales fluctuated throughout 2011."], ["in or into every part of something", "khắp", "There are book clubs throughout the city."]], "throughout the period / the year"], ["meanwhile", "adv", "/ˈmiːnwaɪl/", "time", [["while something else is happening", "trong khi đó, cùng lúc đó", "Donations rose sharply. Meanwhile, the number of members also increased."]], "great for comparing two lines at the same time"], ["over the next …", "phrase", "/ˈəʊvə ðə nekst/", "time", [["during the period of time that follows", "trong … tiếp theo", "Over the next three months, numbers rose dramatically."]], "over the next two years / few months"], ["by the end of", "phrase", "/baɪ ði ˈend əv/", "time", [["not later than the end of a period of time", "đến cuối (giai đoạn)", "By the end of the period, girls read far more books than boys.|By the end of Year 4, there were about 16,000 members."]], "by the end of the period / year"], ["onwards", "adv", "/ˈɒnwədz/", "time", [["continuing from a particular time", "trở đi", "From Year 3 onwards, the number of members rose quickly."]], "from + time + onwards"], ["initially", "adv", "/ɪˈnɪʃəli/", "time", [["at the beginning", "ban đầu, lúc đầu", "Initially, the bookshop had about 800 customers a month."]], "= at first · initial (adj)"], ["eventually", "adv", "/ɪˈventʃuəli/", "time", [["at the end of a period of time or a series of events", "cuối cùng (sau một thời gian)", "Girls eventually overtook boys."]], "⚠️ eventually ≠ 'có thể' (possibly)"], ["whereas", "conj", "/ˌweərˈæz/", "compare", [["used to compare or contrast two facts", "trong khi đó (so sánh đối lập)", "Girls' reading has risen dramatically, whereas boys' reading has fallen."]], "= while"], ["while", "conj", "/waɪl/", "compare", [["used to contrast two things", "trong khi (đối lập)", "While boys read 80 books, girls read 140."], ["during the time that something is happening", "trong lúc", "I read while I'm on the bus."]], "contrast / time"], ["in contrast", "phrase", "/ɪn ˈkɒntrɑːst/", "compare", [["used to show a clear difference between two things", "ngược lại", "In contrast, the figure for girls rose sharply."]], "In contrast to / with + N"], ["however", "adv", "/haʊˈevə(r)/", "compare", [["used to introduce a statement that contrasts with something that has just been said", "tuy nhiên", "Numbers rose until 2011. However, they then fell to 80."]], "at the start of a sentence + comma"], ["compared with", "phrase", "/kəmˈpeəd wɪð/", "compare", [["used when considering the size, quality, etc. of something in relation to something else", "so với", "Compared with boys, girls read far more books in 2012."]], "in comparison with"], ["twice as many as", "phrase", "/ˈtwaɪs əz ˈmeni əz/", "compare", [["used to say that one number is double another", "nhiều gấp đôi", "In 2009, boys read twice as many books as girls."]], "three times as many as · twice as much (uncountable)"], ["similar", "adj", "/ˈsɪmələ(r)/", "compare", [["like somebody or something but not exactly the same", "tương tự", "These trends have followed a similar pattern since 2000."]], "a similar pattern / trend · similar to"], ["the same as", "phrase", "/ðə ˈseɪm əz/", "compare", [["exactly like another thing", "giống như, bằng", "In 2011, the figure for girls was the same as the figure for boys."]], "reach the same level"], ["respectively", "adv", "/rɪˈspektɪvli/", "compare", [["in the same order as the things you have just mentioned", "lần lượt, tương ứng", "These percentages rose to 3 and 5.5 respectively."]], "very useful for writing concisely"], ["Although …", "conj", "/ɔːlˈðəʊ/", "compare", [["despite the fact that", "mặc dù", "Although the figure for graduates is lower, it has also increased."]], "Although + clause (don't use 'but' as well)"], ["similarly", "adv", "/ˈsɪmələli/", "compare", [["in almost the same way", "tương tự", "Donations rose sharply in Year 3. Similarly, membership increased rapidly."]], "similar (adj) to"], ["both … and …", "conj", "/bəʊθ … ənd/", "compare", [["used to emphasize that something is true of two people or things", "cả … và …", "Both the amount of money and the number of members increased."]], "both + plural verb"], ["on the other hand", "phrase", "/ɒn ði ˈʌðə hænd/", "compare", [["used to introduce a different point or a contrast", "mặt khác", "Donations fell in Year 4. On the other hand, membership kept rising."]], "= in contrast · however"], ["opposite", "adj, noun", "/ˈɒpəzɪt/", "compare", [["(adj) as different as possible from something", "ngược, trái ngược", "After Year 3, the two lines moved in opposite directions."], ["(prep/adv) on the other side of a place", "đối diện", "There's a bookshop opposite my school."]], "move in opposite directions"], ["percentage", "noun", "/pəˈsentɪdʒ/", "numbers", [["the number, amount or rate of something, expressed as if it is part of a total of 100", "tỷ lệ phần trăm", "The percentage of illiterate people has fallen."]], "the percentage of + N · percent: 18 percent"], ["proportion", "noun", "/prəˈpɔːʃn/", "numbers", [["a part or share of a whole", "tỷ lệ, phần", "A large proportion of students read online."]], "the proportion of + N"], ["number / amount", "noun", "/ˈnʌmbə(r)/ · /əˈmaʊnt/", "numbers", [["number: used with countable nouns; amount: used with uncountable nouns", "số lượng (đếm được) / lượng (không đếm được)", "the number of students · the number of books|the amount of money received by schools"]], "⚠️ the number of students (NOT the amount of students)"], ["approximately", "adv", "/əˈprɒksɪmətli/", "numbers", [["used to show that a number is not exact", "xấp xỉ, khoảng", "Approximately 90 students enrolled in December."]], "= roughly, around, about"], ["just over / just under", "phrase", "/dʒʌst ˈəʊvə(r)/ · /dʒʌst ˈʌndə(r)/", "numbers", [["slightly more / slightly less than a number", "hơn … một chút / dưới … một chút", "It ends at just over 70% in 2010.|Just under 20 percent of people cannot read."]], "just over 70% ≈ 71–72%"], ["stand at", "phrasal verb", "/ˈstænd ət/", "numbers", [["to be at a particular level", "ở mức", "The figure now stands at 140."]], "useful for current figures"], ["account for", "phrasal verb", "/əˈkaʊnt fə(r)/", "numbers", [["to be a particular amount or part of something", "chiếm (bao nhiêu phần)", "Girls accounted for 60 percent of all library books read."], ["to explain the reason for something", "giải thích", "How do you account for the fall in sales?"]], "account for + %"], ["nearly / almost", "adv", "/ˈnɪəli/ · /ˈɔːlməʊst/", "numbers", [["not completely; a little less than", "gần, suýt", "Customer numbers nearly reached 2,000 in September.|Girls read almost twice as many books as boys."]], "nearly / almost + number"], ["roughly / around", "adv", "/ˈrʌfli/ · /əˈraʊnd/", "numbers", [["approximately; not exactly", "khoảng, xấp xỉ", "Roughly 7,000 people were members in Year 2.|Sales were around 90 a month in July."], ["(roughly) in a way that is not gentle", "thô bạo, mạnh tay", "He pushed the door roughly."]], "= approximately · about"], ["double / triple", "verb", "/ˈdʌbl/ · /ˈtrɪpl/", "numbers", [["to become twice / three times as much or as many", "tăng gấp đôi / gấp ba", "Sales doubled between January and March.|Customer numbers almost tripled from April to September."]], "halve = giảm một nửa"], ["per", "prep", "/pə(r)/ , /pɜː(r)/", "numbers", [["used to express the cost or amount of something for each person, unit, etc.", "mỗi", "Sales rose from 90 per month to 130 per month.|The council gave about £5 per member."]], "90 per month = 90 a month"], ["a quarter / a third / half", "noun", "/ə ˈkwɔːtə(r)/ · /ə θɜːd/ · /hɑːf/", "numbers", [["one of four / three / two equal parts of something", "một phần tư / một phần ba / một nửa", "Membership fell by about a quarter."]], "three quarters · two thirds"], ["in total", "phrase", "/ɪn ˈtəʊtl/", "numbers", [["when everything is counted", "tổng cộng", "In total, the council gave over £100,000 to book clubs."]], "a total of + number"], ["the highest / lowest point", "phrase", "/ðə ˈhaɪɪst/ · /ˈləʊɪst pɔɪnt/", "numbers", [["the top / bottom level on a graph", "điểm cao nhất / thấp nhất", "The highest point was in September, at 130 sales."]], "= peak / low"], ["library", "noun", "/ˈlaɪbrəri/", "speak", [["a building or room in which collections of books are kept for people to read or borrow", "thư viện", "I go to the library twice a week.|The graph shows the number of library books read by boys and girls."]], "⚠️ library ≠ bookshop (a shop that sells books)"], ["borrow", "verb", "/ˈbɒrəʊ/", "speak", [["to take and use something that belongs to somebody else, and return it later", "mượn", "I borrowed the book from the school library.|Can I borrow your notes?"]], "borrow something from somebody ≠ lend something to somebody"], ["recommend", "verb", "/ˌrekəˈmend/", "speak", [["to tell somebody that something is good or useful, or that somebody would be suitable", "giới thiệu, đề xuất", "My teacher recommended this book to me.|I'd recommend reading it to anyone who loves science."], ["to advise somebody to do something", "khuyên", "Experts recommend that children read for at least 20 minutes a day."]], "recommend something to somebody · recommend + V-ing · recommendation (n)"], ["e-book", "noun", "/ˈiː bʊk/", "speak", [["a book in electronic form that you read on a computer, tablet or phone", "sách điện tử", "E-books are cheaper and much easier to carry.|Ebook sales fluctuated during the year."]], "download / read an e-book"], ["audiobook", "noun", "/ˈɔːdiəʊbʊk/", "speak", [["a recording of a book being read aloud", "sách nói", "I listen to audiobooks on the bus to school."]], "listen to an audiobook"], ["bookworm", "noun", "/ˈbʊkwɜːm/", "speak", [["a person who likes reading very much", "mọt sách", "My best friend is a real bookworm – she reads three books a week."]], "informal, positive"], ["page-turner", "noun", "/ˈpeɪdʒ tɜːnə(r)/", "speak", [["a book that is so exciting that you want to read it quickly", "cuốn sách hấp dẫn, đọc không dừng được", "The novel was a real page-turner; I finished it in two days."]], "informal · great for Speaking"], ["genre", "noun", "/ˈʒɒnrə/", "speak", [["a particular type of literature, film or music with typical features", "thể loại", "Fantasy is my favourite genre.|Teenagers enjoy many different genres, from horror to romance."]], "a literary / film genre"], ["author", "noun", "/ˈɔːθə(r)/", "speak", [["a person who writes books, articles, etc.", "tác giả", "Who is your favourite author?|The author explains the topic in a very simple way."]], "a famous / best-selling author"], ["paperback", "noun", "/ˈpeɪpəbæk/", "speak", [["a book with a thick paper cover", "sách bìa mềm", "Paperbacks are cheaper and lighter than hardbacks."]], "⇄ hardback (a book with a stiff cover)"], ["novel", "noun, adj", "/ˈnɒvl/", "speak", [["(noun) a long written story about imaginary people and events", "tiểu thuyết", "I'm reading a novel about a girl who travels back in time.|Harry Potter is a series of seven novels."], ["(adjective) new, different and interesting", "mới lạ, độc đáo", "Learning science through comics is a novel idea."]], "read / write / publish a novel · a detective novel"], ["flick through", "phrasal verb", "/ˌflɪk ˈθruː/", "speak", [["to turn the pages of a book or magazine quickly, looking at them briefly", "lật qua, giở nhanh", "I flicked through a magazine while I was waiting."]], "also: leaf through"], ["relax", "verb", "/rɪˈlæks/", "speak", [["to rest while you are doing something enjoyable, especially after work or effort", "thư giãn", "Reading at bedtime helps children relax.|I read novels to relax after school."], ["to make a rule or control less strict", "nới lỏng (quy định)", "The school has relaxed its rules on mobile phones."]], "relaxing (adj) · relaxation (n)"], ["habit", "noun", "/ˈhæbɪt/", "speak", [["a thing that you do often and almost without thinking", "thói quen", "Parents should help children get into the habit of reading.|Using my phone in bed is a bad habit."]], "a reading habit · get into / break a habit"], ["screen time", "noun", "/ˈskriːn taɪm/", "speak", [["time spent using a smartphone, computer, television, etc.", "thời gian dùng thiết bị màn hình", "Too much screen time can make it hard for teenagers to concentrate."]], "reduce / limit screen time"], ["encourage", "verb", "/ɪnˈkʌrɪdʒ/", "speak", [["to persuade somebody to do something by making it easier or more attractive", "khuyến khích", "How can people be encouraged to read more?|Parents should encourage their children to read."], ["to give somebody support or hope", "động viên", "My teacher encouraged me when I failed my first test."]], "encourage somebody to do something · encouragement (n)"], ["benefit", "noun, verb", "/ˈbenɪfɪt/", "speak", [["(noun) an advantage that something gives you", "lợi ích", "One benefit of reading is that it improves your vocabulary."], ["(verb) to be in a better position because of something", "được lợi, hưởng lợi", "Children benefit greatly from reading with their parents."]], "benefit from something · beneficial (adj)"], ["entertainment", "noun", "/ˌentəˈteɪnmənt/", "speak", [["films, music, books, games, etc. used to entertain people", "sự giải trí", "Many adults choose TV for entertainment instead of books."]], "a form of entertainment"], ["broaden your horizons", "idiom", "/ˈbrɔːdn jɔː(r) həˈraɪznz/", "speak", [["to increase the range of your knowledge and experience", "mở rộng tầm hiểu biết", "Reading books about other cultures broadens your horizons."]], "great for Speaking Part 3"], ["bookshop", "noun", "/ˈbʊkʃɒp/", "speak", [["a shop that sells books", "hiệu sách", "There's a small bookshop near my house that sells second-hand books."]], "NAmE: bookstore · ⚠️ bookshop (mua) ≠ library (mượn)"], ["browse", "verb", "/braʊz/", "speak", [["to look at a lot of things in a shop, without looking for one particular thing", "xem lướt, dạo xem", "I love browsing in bookshops at the weekend."], ["to look for information on the internet", "duyệt web", "I browsed the web for book reviews."]], "browse through · browser (n) = trình duyệt"], ["bestseller", "noun", "/ˌbestˈselə(r)/", "speak", [["a product, especially a book, that is bought by large numbers of people", "sách bán chạy", "The bestsellers are always on the table near the door."]], "best-selling (adj): a best-selling author"], ["second-hand", "adj", "/ˌsekənd ˈhænd/", "speak", [["not new; owned by somebody else before", "cũ, đã qua sử dụng", "Second-hand books are much cheaper."], ["(of information) heard from somebody else, not seen yourself", "nghe gián tiếp", "I only have second-hand information about it."]], "a second-hand bookshop"], ["atmosphere", "noun", "/ˈætməsfɪə(r)/", "speak", [["the feeling or mood that you have in a particular place", "bầu không khí", "The library has a calm, peaceful atmosphere.|I love the atmosphere of old bookshops."], ["the mixture of gases that surrounds the earth", "khí quyển", "Pollution is damaging the earth's atmosphere."]], "a relaxing / friendly atmosphere"], ["cosy", "adj", "/ˈkəʊzi/", "speak", [["warm, comfortable and safe, especially because of being small", "ấm cúng", "It's a cosy little café-bookshop with soft chairs."]], "NAmE: cozy"], ["shelf", "noun", "/ʃelf/ (pl. shelves /ʃelvz/)", "speak", [["a flat board fixed to a wall or in a cupboard, used for putting things on", "kệ, giá", "The shelves are full of English novels."]], "bookshelf"], ["librarian", "noun", "/laɪˈbreəriən/", "speak", [["a person who is in charge of or works in a library", "thủ thư, cán bộ thư viện", "The librarian helped me find a book for my project."]], "library → librarian"], ["discount", "noun", "/ˈdɪskaʊnt/", "speak", [["an amount of money that is taken off the usual cost of something", "giảm giá", "Students get a 10% discount at that bookshop."]], "get / give a discount on something"], ["online retailer", "noun", "/ˌɒnlaɪn ˈriːteɪlə(r)/", "speak", [["a business that sells goods to the public on the internet", "nhà bán lẻ trực tuyến", "Many people buy books from online retailers like Tiki or Shopee because it's cheaper."]], "retail (n) = bán lẻ"], ["convenient", "adj", "/kənˈviːniənt/", "speak", [["useful, easy or quick to do; not causing problems", "tiện lợi", "Buying books online is convenient, but you can't look inside them."], ["near to a particular place; easy to get to", "gần, thuận tiện (vị trí)", "The library is in a convenient location near my school."]], "convenience (n)"], ["community", "noun", "/kəˈmjuːnəti/", "speak", [["all the people who live in a particular area, or a group with shared interests", "cộng đồng", "Book clubs help to build a reading community.|The library is an important part of the local community."]], "a sense of community"], ["quiet / peaceful", "adj", "/ˈkwaɪət/ · /ˈpiːsfl/", "speak", [["without much noise or activity; calm", "yên tĩnh, thanh bình", "The reading room is very quiet, so I can concentrate."]], "⚠️ quiet /ˈkwaɪət/ ≠ quite /kwaɪt/"], ["spacious", "adj", "/ˈspeɪʃəs/", "speak", [["large and with plenty of space", "rộng rãi", "The new library is bright and spacious."]], "⇄ cramped (chật chội)"], ["printed book", "noun", "/ˌprɪntɪd ˈbʊk/", "speak", [["a book on paper, not an e-book", "sách in, sách giấy", "I prefer printed books because I can write notes in them."]], "= paper book · physical book"], ["membership", "noun", "/ˈmembəʃɪp/", "speak", [["the state of being a member of a group or organization", "tư cách thành viên, thẻ hội viên", "Library membership is free for students."], ["the number of people who belong to an organization", "số lượng hội viên", "Book club membership rose rapidly in Year 3."]], "membership card / fee"], ["invest in", "phrasal verb", "/ɪnˈvest ɪn/", "speak", [["to spend money, time or energy on something that will be useful", "đầu tư vào", "The government should invest in public libraries."], ["to buy something useful that will last a long time", "bỏ tiền mua (món đồ đáng giá)", "I invested in a good e-reader."]], "investment (n)"], ["public library", "noun", "/ˌpʌblɪk ˈlaɪbrəri/", "speak", [["a library that anyone can use, usually paid for by the government or council", "thư viện công cộng", "Public libraries give everyone free access to books."]], "free access to"], ["come across", "phrasal verb", "/ˌkʌm əˈkrɒs/", "speak", [["to meet or find somebody or something by chance", "tình cờ gặp, tình cờ thấy", "I came across this novel in a small second-hand bookshop."], ["to make a particular impression", "tạo ấn tượng là", "The owner comes across as very friendly."]], "great for Part 2 stories"], ["socialise", "verb", "/ˈsəʊʃəlaɪz/", "speak", [["to meet and spend time with other people in a friendly way", "giao lưu, giao tiếp xã hội", "Book clubs are a great way to socialise and make new friends."]], "NAmE: socialize · social (adj)"], ["get lost in a book", "idiom", "/ɡet ˈlɒst ɪn ə bʊk/", "speak", [["to be so interested in a book that you forget everything around you", "say mê đọc sách", "Whenever I go to the library, I get lost in a book for hours."]], "informal · great for Speaking"]];
+const VOCAB=RAW.map(a=>({w:a[0],p:a[1],i:a[2],c:a[3],s:a[4],n:a[5]||''}));
+const SUBMIT_EMAIL='maibuingoc.662@gmail.com';
+
+/* ==================== UTILITIES ==================== */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{const v=localStorage.getItem('ielts45hw2_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ielts45hw2_'+k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const norm=s=>String(s).toLowerCase().replace(/[’‘`]/g,"'").replace(/[.,!?;:"]/g,'').replace(/\s+/g,' ').trim();
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const firstLine=t=>String(t||'').split('\n').map(s=>s.trim()).filter(Boolean)[0]||'';
+const ICON='<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+function fillIcons(root=document){$$('button.say',root).forEach(b=>{if(!b.innerHTML.trim()) b.innerHTML=ICON})}
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2800)}
+function confetti(){const em=['🎉','⭐','✨','🌟','🎊'];for(let i=0;i<22;i++){const s=document.createElement('span');s.className='confetti';s.textContent=em[i%em.length];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),2400)}}
+
+/* ==================== SETTINGS ==================== */
+const S={rate:store.get('rate',0.9),accent:store.get('accent','en-GB'),vi:store.get('vi',true)};
+$('#rate').value=S.rate;$('#accent').value=S.accent;$('#showVi').checked=S.vi;document.body.classList.toggle('novi',!S.vi);
+$('#rate').oninput=e=>{S.rate=+e.target.value;store.set('rate',S.rate)};
+$('#accent').onchange=e=>{S.accent=e.target.value;store.set('accent',S.accent);speak(S.accent==='en-GB'?'British English':'American English')};
+$('#showVi').onchange=e=>{S.vi=e.target.checked;store.set('vi',S.vi);document.body.classList.toggle('novi',!S.vi)};
+
+/* ==================== SPEECH ==================== */
+let VOICES=[];
+function loadVoices(){if('speechSynthesis' in window) VOICES=speechSynthesis.getVoices()}
+if('speechSynthesis' in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+function bestVoice(){
+  const lang=S.accent.toLowerCase();
+  const list=VOICES.filter(v=>(v.lang||'').replace('_','-').toLowerCase().startsWith(lang));
+  for(const p of ['Google','Natural','Sonia','Libby','Ryan','Daniel','Serena','Jenny','Aria','Samantha','Microsoft']){const f=list.find(v=>v.name.includes(p));if(f) return f}
+  return list[0]||VOICES.find(v=>(v.lang||'').startsWith('en'))||null;
+}
+let playingBtn=null;
+function speak(text,rate,btn,onend){
+  if(!('speechSynthesis' in window)){toast('This browser cannot read text aloud. Please use Chrome or Edge.');onend&&onend();return}
+  speechSynthesis.cancel();
+  const clean=String(text).replace(/[…_]+/g,' ').replace(/[ˈˌ]/g,'').replace(/\s*\/\s*/g,', ').replace(/\s+/g,' ').trim();
+  const u=new SpeechSynthesisUtterance(clean);const v=bestVoice();if(v) u.voice=v;u.lang=S.accent;u.rate=rate||S.rate;
+  if(playingBtn) playingBtn.classList.remove('playing');
+  if(btn){btn.classList.add('playing');playingBtn=btn}
+  u.onend=u.onerror=()=>{if(btn) btn.classList.remove('playing');onend&&onend()};
+  speechSynthesis.speak(u);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-say]');
+  if(b){speak(b.dataset.say,b.dataset.slow?0.55:null,b.matches('button.say')?b:null);return}
+  const bi=e.target.closest('[data-say-id]');
+  if(bi){speak($('#'+bi.dataset.sayId).innerText,null,bi);return}
+  const t=e.target.closest('.tts');
+  if(t && !e.target.closest('input,select,textarea,.opt')) speak(t.dataset.text||t.innerText);
+});
+
+/* ==================== RECORDING ==================== */
+const REC={stream:null,rec:null,owner:null,timer:null};
+async function getStream(){
+  if(REC.stream && REC.stream.active) return REC.stream;
+  REC.stream=await navigator.mediaDevices.getUserMedia({audio:true});return REC.stream;
+}
+/* start recording; returns a promise of a blob URL. Stops on stopRec() or after maxSec */
+async function startRec(owner,maxSec,onStart){
+  if(REC.rec && REC.rec.state==='recording') stopRec();
+  const st=await getStream();
+  return new Promise(res=>{
+    const chunks=[];const mr=new MediaRecorder(st);REC.rec=mr;REC.owner=owner;
+    mr.ondataavailable=e=>chunks.push(e.data);
+    mr.onstop=()=>{clearTimeout(REC.timer);REC.rec=null;REC.owner=null;res(URL.createObjectURL(new Blob(chunks,{type:mr.mimeType||'audio/webm'})))};
+    mr.start();onStart&&onStart();
+    REC.timer=setTimeout(()=>{if(mr.state==='recording') mr.stop()},maxSec*1000);
+  });
+}
+function stopRec(){if(REC.rec && REC.rec.state==='recording') REC.rec.stop()}
+let currentAudio=null;
+function playURL(url,btn){if(currentAudio) currentAudio.pause();currentAudio=new Audio(url);if(btn){btn.classList.add('playing');currentAudio.onended=()=>btn.classList.remove('playing')}currentAudio.play()}
+
+/* generic .rec boxes */
+function initRecBoxes(root=document){
+  $$('.rec',root).forEach(box=>{
+    if(box._init) return;box._init=true;
+    const rb=$('.recBtn',box),pb=$('.playBtn',box),msg=$('.recMsg',box),dl=$('.dlBtn',box);const max=+(box.dataset.max||60);
+    const label=rb.textContent;let url=null;
+    rb.onclick=async()=>{
+      if(REC.owner===box){stopRec();return}
+      try{
+        url=await startRec(box,max,()=>{box.classList.add('on');rb.textContent='⏹ Stop';msg.textContent='Recording…'});
+        box.classList.remove('on');rb.textContent='🎙️ Record again';pb.disabled=false;msg.textContent='Done! Click “Play back”.';
+        if(dl){dl.href=url;dl.hidden=false}
+      }catch(e){msg.textContent='Cannot use the microphone. Please allow microphone access in your browser.'}
+    };
+    pb.onclick=()=>{if(url) playURL(url,pb)};
+  });
+}
+
+/* ==================== NAVIGATION ==================== */
+function go(p){
+  if(!$('#p-'+p)) p='home';
+  $$('.page').forEach(x=>x.classList.toggle('active',x.id==='p-'+p));
+  $$('.tab').forEach(x=>x.classList.toggle('active',x.dataset.p===p));
+  try{history.replaceState(null,'','#'+p)}catch(e){}
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(p==='game' && !G.started) newGame();
+  if(p==='final') renderFinal();
+}
+$$('.tab').forEach(b=>b.onclick=()=>go(b.dataset.p));
+
+/* ==================== SCORE ==================== */
+const scores=store.get('scores',{});
+function updateScore(){$('#score').textContent=Object.values(scores).reduce((a,b)=>a+b,0)}
+updateScore();
+
+/* ==================== EXERCISE ENGINE ==================== */
+const OPTS={
+  W1:['decreased slightly','downward trend','fell again','fluctuations','increased slightly','peaked','rose sharply','steady trend','upward trend'],
+  G1:['between','during','in','for','from','over'],
+  G2:['at','by','from','in','of','to']
+};
+function buildSelects(){
+  $$('select.gap[data-opts]').forEach(s=>{const list=OPTS[s.dataset.opts]||s.dataset.opts.split(',');
+    s.innerHTML='<option value="">—</option>'+list.map(o=>`<option value="${esc(o)}">${esc(o)}</option>`).join('')});
+}
+document.addEventListener('click',e=>{
+  const o=e.target.closest('.mcq .opt');
+  if(o && !o.closest('#gmodes') && !o.closest('#gbox')){const m=o.closest('.mcq');$$('.opt',m).forEach(x=>x.classList.remove('sel','ok','bad'));o.classList.add('sel')}
+});
+function gradeEx(ex){
+  let ok=0,tot=0;const items=[];
+  $$('.gap',ex).forEach(g=>{tot++;const key=g.dataset.a.split('|');const v=g.value.trim();const good=key.map(norm).includes(norm(v));if(good) ok++;
+    items.push({el:g,good,txt:`${good?'✔':'✘'} ${v||'(blank)'}${good?'':'   → answer: '+key[0]}`})});
+  $$('.mcq',ex).forEach(m=>{tot++;const o=$$('.opt',m);const p=$('.opt.sel',m);const good=!!p&&o.indexOf(p)===+m.dataset.a;if(good) ok++;
+    items.push({el:m,good,txt:`${good?'✔':'✘'} ${p?p.innerText.trim():'(no answer)'}${good?'':'   → answer: '+o[+m.dataset.a].innerText.trim()}`})});
+  return {ok,tot,items};
+}
+function checkEx(ex,silent){
+  const g=gradeEx(ex);
+  $$('.gap',ex).forEach(x=>{const it=g.items.find(i=>i.el===x);x.classList.toggle('ok',it.good);x.classList.toggle('bad',!it.good)});
+  $$('.mcq',ex).forEach(m=>{const o=$$('.opt',m);const p=$('.opt.sel',m);o.forEach(x=>x.classList.remove('ok','bad'));if(p) p.classList.add(o.indexOf(p)===+m.dataset.a?'ok':'bad')});
+  const r=$('.result',ex);r.textContent=`${g.ok}/${g.tot} correct`+(g.ok===g.tot?' · Excellent! 🎉':g.ok>=g.tot*0.7?' · Good job! 👍':' · Try again! 💪');r.classList.toggle('full',g.ok===g.tot);
+  if(!silent){
+    const ft=store.get('first',{});if(ft[ex.id]==null){ft[ex.id]=`${g.ok}/${g.tot}`;store.set('first',ft)}
+    scores[ex.id]=Math.max(scores[ex.id]||0,g.ok);store.set('scores',scores);updateScore();if(g.ok===g.tot) confetti();
+  }
+}
+function showAns(ex){
+  $$('.gap',ex).forEach(g=>{g.value=g.dataset.a.split('|')[0]});
+  $$('.mcq',ex).forEach(m=>{const o=$$('.opt',m);o.forEach(x=>x.classList.remove('sel'));o[+m.dataset.a].classList.add('sel')});
+  checkEx(ex,true);
+}
+function resetEx(ex){$$('.gap',ex).forEach(g=>{g.value='';g.classList.remove('ok','bad')});$$('.opt',ex).forEach(x=>x.classList.remove('sel','ok','bad'));$('.result',ex).textContent=''}
+const pageOf=el=>el.closest('.page').id.slice(2);
+const isUnlocked=el=>!!store.get('sub_'+pageOf(el),null);
+function initExercises(){
+  $$('.ex').forEach(ex=>{
+    const bar=document.createElement('div');bar.className='ex-actions';
+    bar.innerHTML='<button class="btn primary" data-act="check">✔ Check</button><button class="btn" data-act="show">🔒 Show answers</button><button class="btn" data-act="reset">↺ Try again</button><span class="result"></span>';
+    ex.appendChild(bar);
+    bar.addEventListener('click',e=>{const a=e.target.closest('[data-act]');if(!a) return;
+      if(a.dataset.act==='check') checkEx(ex);
+      else if(a.dataset.act==='show'){if(!isUnlocked(ex)){toast('🔒 Answers unlock after you submit this section.');return}showAns(ex)}
+      else resetEx(ex)});
+    $$('input.gap',ex).forEach(g=>{if(!g.getAttribute('size')) g.size=Math.max(8,Math.min(22,g.dataset.a.split('|')[0].length+3))});
+  });
+}
+
+/* ==================== CHARTS ==================== */
+function fmt(v){return Math.abs(v-Math.round(v))<1e-9?Math.round(v).toLocaleString('en-GB'):v.toFixed(1)}
+function chart(id,o){
+  const el=document.getElementById(id);if(!el) return;
+  const W=680,H=o.h||370,L=o.L||66,R=o.y2?70:26,T=o.legend?70:42,B=o.B||(o.rot?78:52);
+  const n=o.labels.length,pw=W-L-R,ph=H-T-B;
+  const X=i=>L+(n===1?pw/2:pw*i/(n-1));
+  const Y=(v,ax)=>{const a=ax===2?o.y2:o;return T+ph*(1-(v-a.min)/(a.max-a.min))};
+  let s=`<svg viewBox="0 0 ${W} ${H}" class="chart" role="img" aria-label="${esc(o.title)}"><text x="${W/2}" y="24" text-anchor="middle" class="c-title">${esc(o.title)}</text>`;
+  for(let v=o.min;v<=o.max+1e-6;v=+(v+o.step).toFixed(6)) s+=`<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" class="c-grid"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end" class="c-ax">${o.prefix||''}${fmt(v)}${o.suffix||''}</text>`;
+  if(o.y2) for(let v=o.y2.min;v<=o.y2.max+1e-6;v=+(v+o.y2.step).toFixed(6)) s+=`<text x="${W-R+8}" y="${Y(v,2)+4}" class="c-ax">${fmt(v)}</text>`;
+  s+=`<line x1="${L}" x2="${L}" y1="${T}" y2="${T+ph}" stroke="#bbb"/><line x1="${L}" x2="${W-R}" y1="${T+ph}" y2="${T+ph}" stroke="#bbb"/>`;
+  if(o.y2) s+=`<line x1="${W-R}" x2="${W-R}" y1="${T}" y2="${T+ph}" stroke="#bbb"/><text transform="translate(${W-10} ${T+ph/2}) rotate(90)" text-anchor="middle" class="c-ax">${esc(o.y2.title)}</text>`;
+  if(o.yTitle) s+=`<text transform="translate(14 ${T+ph/2}) rotate(-90)" text-anchor="middle" class="c-ax">${esc(o.yTitle)}</text>`;
+  o.labels.forEach((lb,i)=>{s+=o.rot?`<text transform="translate(${X(i)+4} ${T+ph+14}) rotate(-45)" text-anchor="end" class="c-lab">${esc(lb)}</text>`:`<text x="${X(i)}" y="${T+ph+20}" text-anchor="middle" class="c-lab">${esc(lb)}</text>`});
+  if(o.xTitle) s+=`<text x="${L+pw/2}" y="${H-6}" text-anchor="middle" class="c-ax">${esc(o.xTitle)}</text>`;
+  o.series.forEach(se=>{
+    const pts=se.data.map(([i,v])=>[X(i),Y(v,se.axis),v,i]);
+    s+=`<polyline fill="none" stroke="${se.color}" stroke-width="3.2" ${se.dash?'stroke-dasharray="3 6"':''} stroke-linejoin="round" stroke-linecap="round" points="${pts.map(p=>p[0]+','+p[1]).join(' ')}"/>`;
+    pts.forEach((p,k)=>{s+=`<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="#fff" stroke="${se.color}" stroke-width="2.5"><title>${esc(o.labels[p[3]])}: ${se.prefix||''}${fmt(p[2])}</title></circle>`;
+      if(o.values) s+=`<text x="${p[0]}" y="${p[1]+(se.dy?se.dy[k]:-10)}" text-anchor="middle" class="c-val">${se.prefix||''}${fmt(p[2])}</text>`});
+  });
+  if(o.legend){let lx=W/2-o.series.length*110;o.series.forEach(se=>{s+=`<line x1="${lx}" x2="${lx+26}" y1="44" y2="44" stroke="${se.color}" stroke-width="3.5" ${se.dash?'stroke-dasharray="3 5"':''}/><text x="${lx+32}" y="48" class="c-lab">${esc(se.name)}</text>`;lx+=230})}
+  el.innerHTML=s+'</svg>';
+}
+function drawCharts(){
+  chart('chShop',{title:'Borderline bookshop',labels:['April','May','June','July','Aug','Sept'],min:0,max:20,step:2,yTitle:'Customer numbers (×100)',xTitle:'Month',values:true,
+    series:[{color:'#1d2140',data:[[0,8],[1,9.5],[2,8.5],[3,18],[4,15.5],[5,19.5]]}]});
+  chart('chCouncil',{title:'Council donations to book clubs',legend:true,labels:['Year 1','Year 2','Year 3','Year 4'],min:0,max:45000,step:5000,prefix:'£',L:76,yTitle:'Amount',
+    y2:{min:0,max:18000,step:2000,title:'Number of book club members'},values:true,
+    series:[{name:'Amount of money given',color:'#1d2140',prefix:'£',data:[[0,21000],[1,23500],[2,40000],[3,35000]]},
+            {name:'Number of book club members',color:'#c2337a',dash:true,axis:2,dy:[20,20,-10,-10],data:[[0,8500],[1,7000],[2,13000],[3,16000]]}]});
+  chart('chWidget',{title:"Mr Widget's Gadget Store · Ebook reader sales, 2011",labels:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'],min:0,max:140,step:10,yTitle:'Number of sales',xTitle:'Month',values:true,
+    series:[{color:'#1d6fd6',data:[[0,55],[1,78],[2,110],[3,85],[4,75],[5,65],[6,90],[7,122],[8,130],[9,115],[10,95],[11,50]]}]});
+}
+
+/* ==================== WRITING PLANNER ==================== */
+const GUIDE={
+  time:{intro:'Paraphrase: shows → illustrates · gave money TO book clubs · over a four-year period',over:'Both figures rose overall · the biggest changes came after Year 2 · no numbers!',
+        b1:'Years 1–2: small changes. Money rose slightly (≈£21,000 → £23,500), WHILE members fell slightly (≈8,500 → 7,000).',
+        b2:'Years 3–4: big changes. Money rose sharply to a peak (£40,000), then fell (£35,000). MEANWHILE, members rose rapidly (≈13,000 → 16,000). Key comparison: money fell, but members kept rising.',
+        p3:'In Years 1 and 2, …',p4:'However, from Year 3 onwards, …'},
+  var:{intro:'Paraphrase: shows → illustrates · gave money TO book clubs · over a four-year period',over:'Both figures rose overall · money fell in the last year, but members kept rising · no numbers!',
+        b1:'Money: ≈£21,000 → slight rise (£23,500) → dramatic rise to a peak of £40,000 (Year 3) → fell by £5,000 to £35,000.',
+        b2:'Members: ≈8,500 → slight fall (7,000) → sharp rise (≈13,000) → ≈16,000. End with a comparison with the money.',
+        p3:'Looking first at the money, …',p4:'As for membership, …'}
+};
+let split=store.get('split','time');
+function applySplit(){
+  $$('#splitPick .opt').forEach(b=>b.classList.toggle('sel',b.dataset.s===split));
+  const g=GUIDE[split];$$('.guide').forEach(s=>s.textContent='· '+g[s.dataset.g]);$('#wp3').placeholder=g.p3;$('#wp4').placeholder=g.p4;
+}
+$('#splitPick').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b) return;split=b.dataset.s;store.set('split',split);applySplit()});
+const PARAS=['#wp1','#wp2','#wp3','#wp4'];
+function wc(){const n=PARAS.map(p=>($(p).value.trim().match(/\S+/g)||[]).length).reduce((a,b)=>a+b,0);$('#wc').textContent=n;$('#wc').classList.toggle('good',n>=150)}
+PARAS.forEach(p=>{$(p).value=store.get(p,'');$(p).addEventListener('input',()=>{store.set(p,$(p).value);wc()})});
+
+/* ==================== SPEAKING ==================== */
+const P3=[
+ {q:"Why do some people still buy books from bookshops when they can buy them online?",ideas:["can look inside and touch the book","enjoy the atmosphere","get advice from staff","come across books by chance","support local businesses","get the book immediately"],
+  s:"In my view, many people still enjoy the experience of a real bookshop. One reason is that they can look inside a book before they buy it, which is impossible online. Another reason is that browsing in a bookshop is relaxing, and you often come across interesting books by chance. For example, many bookshops in big cities now have cafés, so they have become places to meet friends as well."},
+ {q:"Do you think bookshops will disappear in the future? Why or why not?",ideas:["online retailers are cheaper and more convenient","e-books are popular","but people love printed books","bookshops can add cafés and events","some small bookshops may close"],
+  s:"I don't think they will disappear completely, but I'd say there will be fewer of them. This is because online retailers are usually cheaper and more convenient, so small bookshops find it hard to compete. However, the bookshops that offer something special, like a café, book signings or a cosy atmosphere, will probably survive, because people still want a place to enjoy books together."},
+ {q:"What are the advantages of joining a book club?",ideas:["read more regularly","discuss ideas and opinions","meet people and socialise","discover new genres and authors","improve speaking and critical thinking"],
+  s:"I think there are several advantages. Firstly, a book club motivates people to read regularly, because they have to finish the book before the next meeting. Secondly, members can discuss their opinions, which helps them think more deeply and see a story from different points of view. Finally, it's a great way to socialise and make friends with people who have the same interests."},
+ {q:"Should local councils spend money on libraries and book clubs? Why?",ideas:["free access to books for everyone","helps poor families and children","improves literacy","community space","but other priorities: hospitals, roads"],
+  s:"In my opinion, yes, they should. The main reason is that libraries give everyone free access to books, which is especially important for children from poorer families. Libraries and book clubs also bring the local community together. Of course, councils have other priorities like roads and hospitals, but I believe investing in reading is a long-term investment in education."},
+ {q:"How has technology changed the way people read?",ideas:["e-books and e-readers","audiobooks on the bus","reading news on phones","shorter attention spans","online reviews and recommendations"],
+  s:"Technology has changed reading a lot. Nowadays, many people read e-books on their phones or e-readers, and others listen to audiobooks while they travel, so reading is more convenient than before. On the other hand, people tend to read shorter texts, like social media posts, so some experts believe our attention span is getting shorter."},
+ {q:"Are e-readers better than printed books for students?",ideas:["light, can carry many books","cheaper e-books, dictionary built in","screens can tire your eyes","printed books are easier for notes","fewer distractions with paper"],
+  s:"I'd say it depends on the purpose. E-readers are light and can hold hundreds of books, and many have a built-in dictionary, which is useful for language learners. However, for serious studying, I think printed books are better, because it's easier to write notes in them and there are fewer distractions than on a screen."}
+];
+$('#p3qs').innerHTML=P3.map((x,i)=>`
+ <div class="card p3card">
+  <h4 style="margin-top:0"><button class="say" data-say="${esc(x.q)}"></button> ${i+1}. ${esc(x.q)}</h4>
+  <div class="small muted">💡 Idea bank (click to listen):</div>
+  <div class="chips">${x.ideas.map(d=>`<span class="chip tts">${esc(d)}</span>`).join('')}</div>
+  <div class="rec" data-max="60"><span class="dot"></span><button class="btn recBtn">🎙️ Record my answer</button><button class="btn playBtn" disabled>▶️ Play back</button><span class="small muted recMsg">Aim for 30–45 seconds.</span></div>
+  <label class="lbl">✍️ My answer (Opinion → Reasons → Example)</label>
+  <textarea placeholder="In my view, … One reason is that … For example, …"></textarea>
+  <details class="reveal"><summary>Sample answer</summary><div><p><button class="say" data-say="${esc(x.s)}"></button> ${esc(x.s)}</p></div></details>
+ </div>`).join('');
+const p2=$('#p2talk');p2.value=store.get('p2talk','');
+function p2count(){$('#p2wc').textContent=(p2.value.trim().match(/\S+/g)||[]).length}
+p2.oninput=()=>{p2count();store.set('p2talk',p2.value)};p2count();
+(function(){
+  const box=$('#timer1');let left=0,iv=null;const clock=$('#t1clock'),lbl=$('#t1lbl');
+  const show=()=>{clock.textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')};
+  function beep(){try{const a=new (window.AudioContext||window.webkitAudioContext)();[0,.25,.5].forEach(t=>{const o=a.createOscillator(),g=a.createGain();o.frequency.value=880;o.connect(g);g.connect(a.destination);g.gain.setValueAtTime(.2,a.currentTime+t);o.start(a.currentTime+t);o.stop(a.currentTime+t+.15)})}catch(e){}}
+  $$('button',box).forEach(b=>b.onclick=()=>{clearInterval(iv);box.classList.remove('done');left=+b.dataset.t;if(!left){lbl.textContent='Stopped';return}
+    lbl.textContent=b.dataset.l;show();iv=setInterval(()=>{left--;show();if(left<=0){clearInterval(iv);box.classList.add('done');lbl.textContent="⏰ Time's up!";beep()}},1000)});
+})();
+
+/* ==================== VOCABULARY ==================== */
+let curCat='all',filtered=VOCAB;const MYREC={};
+function stem(v){let k=v.w.toLowerCase().split(/[\s\/(,…]+/)[0].replace(/[^a-z-]/g,'');if(k.length>4 && k.endsWith('e')) k=k.slice(0,-1);return k}
+function hl(x,v){const k=stem(v);if(k.length<3) return esc(x);return esc(x).replace(new RegExp('\\b('+k.replace(/-/g,'\\-')+'\\w*)','gi'),'<b>$1</b>')}
+function sayWord(w){return w.replace(/\(.*?\)/g,'').replace(/…/g,'').replace(/\s*\/\s*/g,', ').trim()}
+function recBar(idx){const has=!!MYREC[idx];return `<div class="vrecbar" data-i="${idx}"><button class="vbtn vrec">🎙️ Record</button><button class="vbtn vme" ${has?'':'disabled'}>▶ Me</button><button class="vbtn vcmp" ${has?'':'disabled'}>⇄ Compare</button></div>`}
+function cardHTML(v){
+  const idx=VOCAB.indexOf(v),c=CATS[v.c][1];
+  return `<article class="vcard" style="--c:${c}">
+   <div class="vtop"><div><div class="vw">${esc(v.w)}</div>
+    <div class="vmeta"><span class="pos">${esc(v.p)}</span><span class="ipa">${esc(v.i)}</span></div></div>
+    <div class="vbtns"><button class="say" data-say="${esc(sayWord(v.w))}" title="Listen"></button><button class="say" data-say="${esc(sayWord(v.w))}" data-slow="1" title="Listen slowly">🐢</button></div></div>
+   ${recBar(idx)}
+   <ol class="senses">${v.s.map(s=>`<li><div class="en">${esc(s[0])}</div><div class="vi">🇻🇳 ${esc(s[1])}</div>${s[2]?`<ul class="exl">${s[2].split('|').map(x=>`<li><button class="say sm" data-say="${esc(x)}"></button><span>${hl(x,v)}</span></li>`).join('')}</ul>`:''}</li>`).join('')}</ol>
+   ${v.n?`<div class="note">💬 ${esc(v.n)}</div>`:''}
+   <div class="cat-tag" style="margin-top:6px">${CATS[v.c][0]}</div>
+  </article>`;
+}
+function renderCats(){
+  $('#catbar').innerHTML=`<span class="chip ${curCat==='all'?'picked':''}" data-cat="all">All (${VOCAB.length})</span>`+
+   Object.entries(CATS).map(([k,[n,c]])=>`<span class="chip ${curCat===k?'picked':''}" data-cat="${k}" style="--c:${c}">${n} (${VOCAB.filter(v=>v.c===k).length})</span>`).join('');
+}
+function renderVocab(){
+  const q=norm($('#vsearch').value);
+  filtered=VOCAB.filter(v=>(curCat==='all'||v.c===curCat)&&(!q||norm(v.w+' '+v.s.map(s=>s[0]+' '+s[1]).join(' ')).includes(q)));
+  $('#vgrid').innerHTML=filtered.map(cardHTML).join('')||'<p class="muted">No words found.</p>';
+  $('#vcount').textContent=filtered.length+' items';fillIcons($('#vgrid'));
+}
+function updRecCount(){const n=Object.keys(MYREC).length;$('#recCount').textContent=n?`· 🎙️ You have recorded ${n} word${n>1?'s':''}`:''}
+document.addEventListener('click',async e=>{
+  const bar=e.target.closest('.vrecbar');if(!bar) return;const idx=+bar.dataset.i;const v=VOCAB[idx];
+  $$(`.vrecbar[data-i="${idx}"]`).forEach(x=>x);
+  if(e.target.closest('.vrec')){
+    const b=e.target.closest('.vrec');
+    if(REC.owner===bar){stopRec();return}
+    try{
+      const url=await startRec(bar,5,()=>{b.textContent='⏹ Stop';b.classList.add('recording')});
+      MYREC[idx]=url;b.textContent='🎙️ Again';b.classList.remove('recording');
+      $$('.vme,.vcmp',bar).forEach(x=>x.disabled=false);updRecCount();playURL(url);
+      const ws=store.get('recorded',[]);if(!ws.includes(v.w)){ws.push(v.w);store.set('recorded',ws)}
+    }catch(err){toast('Cannot use the microphone. Please allow microphone access.')}
+  } else if(e.target.closest('.vme')){if(MYREC[idx]) playURL(MYREC[idx],e.target.closest('.vme'))}
+  else if(e.target.closest('.vcmp')){const b=e.target.closest('.vcmp');speak(sayWord(v.w),null,b,()=>setTimeout(()=>{if(MYREC[idx]) playURL(MYREC[idx],b)},350))}
+});
+$('#catbar').addEventListener('click',e=>{const c=e.target.closest('[data-cat]');if(!c) return;curCat=c.dataset.cat;renderCats();renderVocab()});
+$('#vsearch').oninput=renderVocab;
+
+/* flashcards (with recording) */
+let fcList=[],fcI=0;
+function fcShow(){
+  const v=fcList[fcI];$('#fcCard').classList.remove('flip');const idx=VOCAB.indexOf(v);
+  $('#fcFront').innerHTML=`<div class="cat-tag" style="--c:${CATS[v.c][1]}">${CATS[v.c][0]}</div><div class="vw" style="margin:10px 0">${esc(v.w)}</div><div class="ipa">${esc(v.i)}</div><div class="pos" style="margin:8px 0">${esc(v.p)}</div><button class="say" data-say="${esc(sayWord(v.w))}"></button>${recBar(idx)}<p class="small muted">Click the card to turn it over</p>`;
+  $('#fcBack').innerHTML=`<div class="vw" style="font-size:26px">${esc(v.w)}</div><p class="en" style="font-size:18px;font-weight:600;margin:10px 0">${esc(v.s[0][0])}</p><p class="vi" style="font-size:18px">${esc(v.s.map(s=>s[1]).join(' · '))}</p>${v.s[0][2]?`<p class="small"><i>${esc(v.s[0][2].split('|')[0])}</i></p>`:''}`;
+  $('#fcPos').textContent=(fcI+1)+' / '+fcList.length;fillIcons($('#fcModal'));speak(sayWord(v.w));
+}
+$('#fcOpen').onclick=()=>{fcList=filtered.length?filtered:VOCAB;fcI=0;$('#fcModal').classList.add('open');fcShow()};
+$('#fcCard').onclick=e=>{if(e.target.closest('button')) return;$('#fcCard').classList.toggle('flip')};
+$('#fcNext').onclick=()=>{fcI=(fcI+1)%fcList.length;fcShow()};
+$('#fcPrev').onclick=()=>{fcI=(fcI-1+fcList.length)%fcList.length;fcShow()};
+$('#fcShuffle').onclick=()=>{fcList=shuffle(fcList);fcI=0;fcShow()};
+$('#fcClose').onclick=()=>{$('#fcModal').classList.remove('open');renderVocab()};
+$('#fcModal').onclick=e=>{if(e.target.id==='fcModal') $('#fcClose').click()};
+document.addEventListener('keydown',e=>{if(!$('#fcModal').classList.contains('open')) return;
+  if(e.key==='ArrowRight') $('#fcNext').click(); else if(e.key==='ArrowLeft') $('#fcPrev').click(); else if(e.key==='Escape') $('#fcClose').click()});
+
+/* ==================== GAME ==================== */
+const G={mode:'listen',qs:[],i:0,score:0,started:false};
+function gapExample(v){
+  const k=stem(v);if(k.length<3) return null;
+  for(const s of v.s){if(!s[2]) continue;for(const x of s[2].split('|')){const re=new RegExp('\\b'+k.replace(/-/g,'\\-')+'\\w*','i');if(re.test(x)) return x.replace(re,'_____')}}
+  return null;
+}
+function newGame(){
+  G.started=true;G.i=0;G.score=0;let pool=VOCAB;if(G.mode==='gap') pool=pool.filter(v=>gapExample(v));
+  G.qs=shuffle(pool).slice(0,10).map(v=>{const same=shuffle(pool.filter(x=>x!==v&&x.c===v.c)),other=shuffle(pool.filter(x=>x!==v&&x.c!==v.c));
+    return {v,opts:shuffle([v,...[...same,...other].slice(0,3)]),ex:gapExample(v)}});
+  renderQ();
+}
+function renderQ(){
+  $('#gprog').style.width=(G.i/G.qs.length*100)+'%';
+  if(G.i>=G.qs.length){
+    $('#gbox').innerHTML=`<div style="font-size:56px">${G.score>=8?'🏆':G.score>=5?'👏':'💪'}</div><div class="prompt">You scored ${G.score}/${G.qs.length}!</div><button class="btn primary big" id="again">▶ Play again</button>`;
+    $('#again').onclick=newGame;if(G.score===G.qs.length) confetti();
+    scores['game_'+G.mode]=Math.max(scores['game_'+G.mode]||0,G.score);store.set('scores',scores);updateScore();return;
+  }
+  const q=G.qs[G.i];let prompt='';
+  if(G.mode==='listen') prompt=`<button class="say" style="width:64px;height:64px" data-say="${esc(sayWord(q.v.w))}"></button><div class="small muted" style="margin-top:6px">Click to listen again</div>`;
+  else if(G.mode==='meaning') prompt=`<div class="small muted">Which word means:</div>“${esc(q.v.s[0][0])}”<div class="vi small">${esc(q.v.s[0][1])}</div>`;
+  else prompt=`<div class="small muted">Choose the best word:</div><i>${esc(q.ex)}</i>`;
+  $('#gbox').innerHTML=`<div class="muted small">Question ${G.i+1} / ${G.qs.length} · ⭐ ${G.score}</div><div class="prompt">${prompt}</div><div class="opts">${q.opts.map((o,k)=>`<button class="opt" data-k="${k}">${esc(o.w)}</button>`).join('')}</div><div id="gfb" style="min-height:40px;margin-top:12px"></div>`;
+  fillIcons($('#gbox'));if(G.mode==='listen') setTimeout(()=>speak(sayWord(q.v.w)),250);
+  $$('#gbox .opt').forEach(b=>b.onclick=()=>{
+    if($('#gbox').dataset.lock==='1') return;$('#gbox').dataset.lock='1';
+    const right=q.opts[+b.dataset.k]===q.v;
+    if(right){b.classList.add('ok');G.score++}else{b.classList.add('bad');$$('#gbox .opt')[q.opts.indexOf(q.v)].classList.add('ok')}
+    $('#gfb').innerHTML=`${right?'✅ Correct!':'❌ The answer is'} <b>${esc(q.v.w)}</b> <span class="ipa">${esc(q.v.i)}</span>: ${esc(q.v.s[0][0])}`;
+    speak(sayWord(q.v.w));setTimeout(()=>{$('#gbox').dataset.lock='0';G.i++;renderQ()},2200);
+  });
+}
+$('#gmodes').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b) return;$$('#gmodes .opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');G.mode=b.dataset.m;newGame()});
+
+/* ==================== SUBMIT (FormSubmit) ==================== */
+const SECTIONS={write:'Writing Task 1',grammar:'Prepositions',spell:'Adverbs (Spelling)',speak:'Speaking practice',game:'Vocabulary game'};
+function exTitle(ex){const n=$('.num',ex)?.innerText.trim()||'';const t=firstLine($('.ins',ex)?.innerText);return `Ex ${n}: ${t.length>90?t.slice(0,90)+'…':t}`}
+function fieldLabel(el){
+  let own='';let p=el.previousElementSibling;
+  while(p){if(p.tagName==='LABEL'||/^H[34]$/.test(p.tagName)){const c=p.cloneNode(true);c.querySelectorAll('.guide').forEach(g=>g.remove());own=c.textContent.trim();break}p=p.previousElementSibling}
+  if(!own&&el.parentNode.querySelector(':scope > label')) own=el.parentNode.querySelector(':scope > label').innerText.trim();
+  const card=el.closest('.card');let head='';if(card){const h=card.querySelector(':scope > h4, :scope > .ex-head .ins');head=h?firstLine(h.innerText):''}
+  return [head,own].filter(Boolean).join(' › ')||el.placeholder||'Answer';
+}
+function buildReport(page){
+  const sec=$('#p-'+page);const L=[];let ok=0,tot=0,checked=0,exN=0;
+  if(page==='game'){
+    const m={listen:'Listen & choose',meaning:'Guess from the definition',gap:'Complete the sentence'};
+    Object.keys(m).forEach(k=>{const s=scores['game_'+k];L.push(`${m[k]}: ${s==null?'not played':s+'/10 (best score)'}`);if(s!=null){ok+=s;tot+=10;checked++}});
+    const rw=store.get('recorded',[]);L.push('',`🎙️ Words recorded in the vocabulary bank: ${rw.length}${rw.length?' ('+rw.join(', ')+')':''}`);
+    return {ok,tot,text:L.join('\n'),exN:3,checked};
+  }
+  if(page==='write') L.push(`Body split chosen: ${split==='time'?'by time (Years 1–2 / Years 3–4)':'by variable (money / members)'}`,'');
+  $$('.ex',sec).forEach(ex=>{exN++;const g=gradeEx(ex);ok+=g.ok;tot+=g.tot;if($('.result',ex).textContent) checked++;
+    const ft=store.get('first',{});L.push(`■ ${exTitle(ex)}  →  final ${g.ok}/${g.tot} · first try ${ft[ex.id]||'not checked'}`);
+    g.items.forEach((it,i)=>L.push(`   ${i+1}. ${it.txt}`));L.push('')});
+  const open=$$('textarea, input.txt',sec).filter(el=>!el.closest('.submit-card')&&el.value.trim());
+  if(open.length){L.push('■ WRITTEN ANSWERS');open.forEach(el=>{let v=el.value.trim();if(el.matches('.para-in, #p2talk')) v+=`\n   (${(v.match(/\S+/g)||[]).length} words)`;L.push(`▸ ${fieldLabel(el)}\n${v}\n`)})}
+  if(page==='write'){const n=+$('#wc').textContent;L.push(`TOTAL WORDS (Task 1 answer): ${n}`,'')}
+  $$('.check-list',sec).forEach(cl=>{const lab=$$('label',cl);const on=lab.filter(l=>$('input',l).checked);if(on.length){L.push(`■ ${firstLine(cl.innerText)}: ${on.length}/${lab.length} ticked`);on.forEach(l=>L.push('   ☑ '+l.innerText.trim()));L.push('')}});
+  return {ok,tot,text:L.join('\n'),exN,checked};
+}
+function lockReveals(){
+  $$('.page').forEach(pg=>{const page=pg.id.slice(2);if(!SECTIONS[page]) return;const open=!!store.get('sub_'+page,null);
+    $$('details.reveal',pg).forEach(d=>{d.classList.toggle('locked',!open);if(!open) d.open=false});
+    $$('[data-act=show]',pg).forEach(b=>b.textContent=open?'👁 Show answers':'🔒 Show answers')});
+}
+document.addEventListener('click',e=>{const sm=e.target.closest('details.reveal.locked > summary');if(sm){e.preventDefault();toast('🔒 This unlocks after you submit this section.')}},true);
+function renderProgress(){
+  $('#hwProgress').innerHTML='<ul class="prog">'+Object.entries(SECTIONS).map(([k,v])=>{const d=store.get('sub_'+k,null);
+    return `<li>${d?'✅':'⬜'} <a href="#${k}" data-go2="${k}">${v}</a> <span class="small muted">${d?'submitted '+esc(d):'not submitted yet'}</span></li>`}).join('')+(store.get('sub_all',null)?`<li>📦 <b>Whole homework</b> <span class="small muted">submitted ${esc(store.get('sub_all'))}</span></li>`:'')+'</ul>';
+}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go2]');if(a){e.preventDefault();go(a.dataset.go2)}});
+/* ---------- sending with FormSubmit ---------- */
+const PAGE_URL='';   // optional: paste your GitHub Pages link here, e.g. 'https://yourname.github.io/ielts/homework.html'
+const IS_LOCAL=location.protocol==='file:';
+async function sendForm(data){
+  if(IS_LOCAL && !PAGE_URL) throw new Error('LOCAL_FILE');
+  data._url=PAGE_URL||location.href.split('#')[0];
+  data._captcha='false';
+  let res;
+  try{res=await fetch('https://formsubmit.co/ajax/'+SUBMIT_EMAIL,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})}
+  catch(e){throw new Error('NETWORK')}
+  const j=await res.json().catch(()=>({}));
+  if(!res.ok||String(j.success)!=='true') throw new Error(j.message||('HTTP '+res.status));
+  return j;
+}
+function failMsg(m){
+  const backup='<br>👉 Your work is <b>not lost</b>. Use <b>📋 Copy my work</b>, <b>⬇️ Download</b> or <b>✉️ Send with my email app</b> below and send it to your teacher.';
+  if(m==='LOCAL_FILE') return '⚠️ This page was opened as a <b>file on your computer</b>, so it cannot send email. Please open the <b>link</b> your teacher gave you and submit again.'+backup;
+  if(m==='NETWORK') return '⚠️ No internet connection (or the email service is blocked).'+backup;
+  if(/activat/i.test(m)) return '⚠️ The email service is <b>waiting for your teacher to activate it</b>. (Teacher: check the inbox and Spam folder of '+SUBMIT_EMAIL+' for an email from FormSubmit and click “Activate Form”, then submit again.)'+backup;
+  return '⚠️ The email could not be sent. Message from the email service: <i>'+esc(m)+'</i>'+backup;
+}
+
+/* ---------- backup helpers: copy / download / email app ---------- */
+const BACKUP_HTML=(id='')=>`<div class="sub-backup"${id?` id="${id}"`:''}>
+  <div class="small"><b>📌 Backup:</b> in case the email doesn't arrive, also send your work to your teacher (Teams / Zalo / email).</div>
+  <div class="sub-fallback"><button class="btn" data-copy>📋 Copy my work</button><button class="btn" data-dl>⬇️ Download (.txt)</button><button class="btn" data-mail>✉️ Send with my email app</button></div>
+</div>`;
+async function copyText(t){
+  try{await navigator.clipboard.writeText(t);return true}catch(e){
+    try{const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();const ok=document.execCommand('copy');ta.remove();return ok}catch(e2){return false}}
+}
+function downloadText(t,fname){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));a.download=fname;document.body.appendChild(a);a.click();a.remove()}
+async function mailText(subject,t){
+  let body=t;
+  if(t.length>1500){const ok=await copyText(t);body=(ok?'My work has been copied. I will paste it below (Ctrl+V / ⌘+V):\n\n':'Please see the attached .txt file.\n\n');if(!ok) downloadText(t,'My work.txt');toast(ok?'📋 Copied! Paste it into the email.':'Downloaded. Attach the file to the email.')}
+  location.href=`mailto:${SUBMIT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+const safeName=()=>(store.get('stuName','student')||'student').replace(/[^\p{L}\d _-]/gu,'').trim()||'student';
+function sectionReport(page){
+  const name=store.get('stuName','')||'(no name)';const label=SECTIONS[page];const r=buildReport(page);
+  const pct=r.tot?Math.round(r.ok/r.tot*100):0;const when=new Date().toLocaleString('en-GB');
+  return {name,label,r,pct,when,subject:`[Homework 2] IELTS 4–5 · ${name} · ${label} · ${r.ok}/${r.tot}`,
+    text:`HOMEWORK · IELTS 4–5 · Bookshops, Book Clubs & Trends\nStudent: ${name}\nSection: ${label}\nScore: ${r.ok}/${r.tot} (${pct}%)\nDate: ${when}\n\n${r.text}`};
+}
+function initSubmit(){
+  Object.entries(SECTIONS).forEach(([page,label])=>{
+    const card=document.createElement('div');card.className='card submit-card';card.dataset.page=page;
+    card.innerHTML=`<h3>📤 Submit your work: ${label}</h3>
+      <p class="small muted">Check your answers first. Your teacher receives your answers, your first-try and final scores, and your written work. 🔒 Answers unlock after you submit.</p>
+      <div class="sub-row"><input class="txt stuName" placeholder="Your full name" autocomplete="name"><button class="btn primary big" data-submit="${page}">📤 Submit ${label}</button></div>
+      <div class="sub-status small"></div>${BACKUP_HTML()}`;
+    $('#p-'+page).appendChild(card);
+    const last=store.get('sub_'+page,null);if(last) $('.sub-status',card).innerHTML=`✅ Last submitted: ${esc(last)}`;
+  });
+  $$('.stuName').forEach(i=>{i.value=store.get('stuName','');i.oninput=()=>{store.set('stuName',i.value);$$('.stuName').forEach(x=>{if(x!==i) x.value=i.value})}});
+  document.addEventListener('click',async e=>{
+    const card=e.target.closest('.submit-card');if(!card) return;const page=card.dataset.page;
+    const needName=()=>{if(!$('.stuName',card).value.trim()){toast('Please type your full name first.');$('.stuName',card).focus();return true}return false};
+    if(e.target.closest('[data-copy]')){if(needName())return;const R=sectionReport(page);toast(await copyText(R.text)?'📋 Copied! Paste it into a message to your teacher.':'Could not copy. Please use Download.');return}
+    if(e.target.closest('[data-dl]')){if(needName())return;const R=sectionReport(page);downloadText(R.text,`${safeName()} - ${R.label}.txt`);return}
+    if(e.target.closest('[data-mail]')){if(needName())return;const R=sectionReport(page);mailText(R.subject,R.text);return}
+    const b=e.target.closest('[data-submit]');if(!b) return;
+    if(needName()) return;
+    const R=sectionReport(page),r=R.r;
+    if(r.checked<r.exN && !confirm(`You have checked ${r.checked} of ${r.exN} exercises. Submit anyway?`)) return;
+    if(page==='write' && +$('#wc').textContent<150 && !confirm(`Your Task 1 answer has only ${$('#wc').textContent} words (minimum 150). Submit anyway?`)) return;
+    const st=$('.sub-status',card);st.textContent='⏳ Sending…';b.disabled=true;
+    try{
+      await sendForm({_subject:R.subject,_template:'box',Student:R.name,Section:R.label,Score:`${r.ok}/${r.tot} (${R.pct}%)`,Submitted:R.when,Answers:r.text||'(no answers)'});
+      st.innerHTML=`✅ Submitted! Score ${r.ok}/${r.tot}. Sent at ${esc(R.when)}.<br><span class="muted">📌 To be safe, also click <b>Copy my work</b> and send it to your teacher.</span>`;
+      store.set('sub_'+page,`${R.when} (${r.ok}/${r.tot})`);b.textContent='📤 Submit again';confetti();lockReveals();renderProgress();toast('🔓 Answers and model answers are now unlocked for this section.');
+    }catch(err){st.innerHTML=failMsg(err.message);card.querySelector('.sub-backup').classList.add('pulse')}
+    finally{b.disabled=false}
+  });
+}
+
+/* ==================== SUBMIT ALL ==================== */
+function sectionStats(page){
+  const r=buildReport(page);const sec=$('#p-'+page);const extra=[];const warn=[];
+  if(page==='write'){const n=+$('#wc').textContent;extra.push(`Task 1: ${n} words`);if(n<150) warn.push(`Writing: your Task 1 answer has ${n} words (minimum 150).`)}
+  if(page==='speak'){const n=($('#p2talk').value.trim().match(/\S+/g)||[]).length;const p3=$$('#p3qs textarea').filter(t=>t.value.trim()).length;
+    extra.push(`Part 2 talk: ${n} words`,`Part 3: ${p3}/${P3.length} answers`);if(!n) warn.push('Speaking: you have not written your Part 2 talk.');if(p3<P3.length) warn.push(`Speaking: you answered ${p3} of ${P3.length} Part 3 questions.`)}
+  if(page==='game'){if(r.checked<3) warn.push(`Game: you played ${r.checked} of 3 modes.`)}
+  else if(r.checked<r.exN) warn.push(`${SECTIONS[page]}: you checked ${r.checked} of ${r.exN} exercises.`);
+  return {r,extra,warn};
+}
+function renderFinal(){
+  let ok=0,tot=0;const warns=[];
+  const rows=Object.entries(SECTIONS).map(([k,label])=>{const {r,extra,warn}=sectionStats(k);ok+=r.ok;tot+=r.tot;warns.push(...warn);
+    const done=k==='game'?`${r.checked}/3 modes played`:(r.exN?`${r.checked}/${r.exN} checked`:'Recording + written answers');const d=store.get('sub_'+k,null);
+    return `<tr><td><a href="#${k}" data-go2="${k}" style="color:inherit;font-weight:700">${label}</a></td><td>${done}</td><td><b>${r.tot?r.ok+'/'+r.tot:'—'}</b></td><td>${extra.join('<br>')||'—'}</td><td>${d?'<span class="st-ok">✅ sent</span>':(warn.length?'<span class="st-warn">⚠️ not finished</span>':'<span class="st-ok">✔ ready</span>')}</td></tr>`}).join('');
+  $('#finalTable').innerHTML='<tr><th>Section</th><th>Progress</th><th>Score</th><th>Written work</th><th>Status</th></tr>'+rows;
+  const pct=tot?Math.round(ok/tot*100):0;
+  $('#finalTotal').innerHTML=`Total score: ${ok}/${tot} (${pct}%)<div class="bar"><i style="width:${pct}%"></i></div>`;
+  $('#finalWarn').innerHTML=warns.length?`<b>⚠️ Before you submit:</b><ul>${warns.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:'<p class="st-ok">🎉 Everything is finished. You are ready to submit!</p>';
+  const last=store.get('sub_all',null);if(last&&!$('#allStatus').textContent) $('#allStatus').innerHTML=`✅ Whole homework last submitted: ${esc(last)}`;
+  return {ok,tot,pct,warns};
+}
+$('#refreshFinal').onclick=renderFinal;
+function allReportData(){
+  const name=store.get('stuName','')||'(no name)';const f=renderFinal();const when=new Date().toLocaleString('en-GB');
+  const summary=Object.entries(SECTIONS).map(([k,label])=>{const {r,extra}=sectionStats(k);return `• ${label}: ${r.tot?r.ok+'/'+r.tot:'—'}${extra.length?' · '+extra.join(' · '):''}`}).join('\n');
+  const details=Object.entries(SECTIONS).map(([k,label])=>`\n══════════ ${label.toUpperCase()} ══════════\n${buildReport(k).text}`).join('\n');
+  const text=`HOMEWORK (WHOLE) · IELTS 4–5 · Bookshops, Book Clubs & Trends\nStudent: ${name}\nTotal score: ${f.ok}/${f.tot} (${f.pct}%)\nDate: ${when}\n\nSUMMARY\n${summary}\n${f.warns.length?'\nNOT FINISHED:\n• '+f.warns.join('\n• ')+'\n':''}${details}`;
+  return {name,f,when,summary,details,text,subject:`[Homework 2 · FULL] IELTS 4–5 · ${name} · ${f.ok}/${f.tot} (${f.pct}%)`};
+}
+$('#allBackup').outerHTML=BACKUP_HTML('allBackup');
+const needAllName=()=>{if(!$('#p-final .stuName').value.trim()){toast('Please type your full name first.');$('#p-final .stuName').focus();return true}return false};
+$('#allBackup').addEventListener('click',async e=>{
+  if(!e.target.closest('button')||needAllName()) return;const D=allReportData();
+  if(e.target.closest('[data-copy]')) toast(await copyText(D.text)?'📋 Copied! Paste it into a message to your teacher.':'Could not copy. Please use Download.');
+  else if(e.target.closest('[data-dl]')) downloadText(D.text,`${safeName()} - Whole homework.txt`);
+  else if(e.target.closest('[data-mail]')) mailText(D.subject,D.text);
+});
+$('#submitAll').onclick=async()=>{
+  if(needAllName()) return;
+  const D=allReportData(),f=D.f;
+  if(f.warns.length && !confirm(`Your homework is not finished yet:\n\n• ${f.warns.join('\n• ')}\n\nSubmit anyway?`)) return;
+  const st=$('#allStatus'),b=$('#submitAll');st.textContent='⏳ Sending…';b.disabled=true;
+  try{
+    await sendForm({_subject:D.subject,_template:'box',Student:D.name,'Total score':`${f.ok}/${f.tot} (${f.pct}%)`,Submitted:D.when,Summary:D.summary,'Not finished':f.warns.join(' | ')||'—',Details:D.details});
+    Object.keys(SECTIONS).forEach(k=>store.set('sub_'+k,`${D.when} (whole homework)`));store.set('sub_all',`${D.when} (${f.ok}/${f.tot})`);
+    st.innerHTML=`✅ Your whole homework was sent! Total ${f.ok}/${f.tot}. Sent at ${esc(D.when)}.<br><span class="muted">📌 To be safe, also click <b>Copy my work</b> and send it to your teacher.</span>`;b.textContent='📦 Submit again';
+    lockReveals();renderProgress();renderFinal();confetti();toast('🔓 All answers and model answers are now unlocked.');
+  }catch(err){st.innerHTML=failMsg(err.message);$('#allBackup').classList.add('pulse')}
+  finally{b.disabled=false}
+};
+
+/* ==================== STUDENT NAME ==================== */
+function refreshName(){
+  const n=(store.get('stuName','')||'').trim();
+  $('#nameShow').textContent=n||'Add your name';$('#namePill').classList.toggle('missing',!n);
+  $('#nameOk').innerHTML=n?'✅ Saved':'';$$('.stuName').forEach(i=>{if(document.activeElement!==i) i.value=n;i.classList.toggle('need',!n)});
+}
+document.addEventListener('input',e=>{if(e.target.matches('.stuName')){store.set('stuName',e.target.value);refreshName()}});
+$('#namePill').onclick=()=>{go('home');setTimeout(()=>$('#homeName').focus(),300)};
+$('#nameSave').onclick=()=>{const v=$('#modalName').value.trim();if(v.split(/\s+/).length<2&&!confirm('Is this your full name? (e.g. Nguyen Van An)')) return;if(!v){$('#modalName').focus();return}store.set('stuName',v);refreshName();$('#nameModal').classList.remove('open');toast('👋 Hi '+v+'! Good luck with your homework.')};
+$('#modalName').addEventListener('keydown',e=>{if(e.key==='Enter') $('#nameSave').click()});
+if(IS_LOCAL && !PAGE_URL) $('#localWarn').hidden=false;
+
+/* ==================== INIT ==================== */
+buildSelects();initExercises();drawCharts();applySplit();wc();renderCats();renderVocab();updRecCount();initSubmit();lockReveals();renderProgress();initRecBoxes();fillIcons();
+go((location.hash||'#home').slice(1));
+refreshName();if(!(store.get('stuName','')||'').trim()){$('#nameModal').classList.add('open');setTimeout(()=>$('#modalName').focus(),200)}
+</script>
+</body>
+</html>
